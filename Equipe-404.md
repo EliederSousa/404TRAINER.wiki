@@ -5,7 +5,8 @@ Cursando o 4º semestre do curso de Ciência da Computação pela Universidade P
 teste
 
 ## Matheus Henrique da Silva Apostulo
-teste
+Graduando em Ciência da Computação pela Faculdade de Computação e Informática da Universidade Presbiteriana Mackenzie. O curso está promovendo suas primeiras experiências na área da computação, porém, por estar no 4º semestre, suas primeiras perspectivas já começaram a se desenvolver, como exemplo, não só o interesse na área de Inteligência Artificial ao ingressar na LIGA IA&CD - Mackenzie, mas também em desenvolvimento web. 
+
 
 ## Valdir Lopes Junior
 Estudante de Ciência da Computação, estou cursando o 4º semestre na instituição de ensino Universidade Presbiteriana Mackenzie, unidade de Higienópolis - São Paulo, no período matutino.

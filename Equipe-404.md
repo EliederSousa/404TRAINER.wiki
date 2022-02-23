@@ -9,5 +9,5 @@ teste
 
 ## Valdir Lopes Junior
 Estudante de Ciência da Computação, estou cursando o 4º semestre na instituição de ensino Universidade Presbiteriana Mackenzie, unidade de Higienópolis - São Paulo, no período matutino.
-Formado em Técnico em Desenvolvimento de Sistemas pela ETEC de Cotia. Em que, projetei sistemas desktop utilizando as ferramentas Java + SGBD MYSQL e C#, páginas web utilizando HTML, CSS, PHP e Javascript.
+Formado em Técnico em Desenvolvimento de Sistemas pela ETEC de Cotia. Projetou sistemas desktop utilizando as ferramentas Java + SGBD MYSQL e C#, páginas web utilizando HTML, CSS, PHP e Javascript.
 Ministrou um curso básico com função de ensino das bases HTML5/CSS ao público da região de Cotia/SP, aplicando métodos práticos para o entendimento e aprendizado dos estudos transmitidos ao social.

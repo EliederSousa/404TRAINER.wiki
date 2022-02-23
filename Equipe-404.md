@@ -2,7 +2,7 @@
 Cursando o 4º semestre do curso de Ciência da Computação pela Universidade Presbiteriana Mackenzie, em São Paulo. Formado em Redes de Computadores pelo SENAI - Suiço Brasileiro - 2010. Trabalhei durante sete anos em uma empresa de manutenção de notebooks e servidores, dando suporte e configurando redes. Programador de jogos indie desde 2008, trabalhando com linguagens como C++, Javascript e ActionScript (obsoleto); criação de páginas PHP, usando Javascript, CSS e HTML.
 
 ## José Eduardo Bernardino Jorge
-teste
+Atualmente cursando o 4° semestre de Ciência da Computação na Universidade Presbiteriana Mackenzie (UPM) Higienópolis - São Paulo. Fui um dos participantes da equipe de robótica(EV3 e NXT) da minha escola no periodo do ensino fundamental e médio. Realizo pequenos projetos acadêmicos utilizando as ferramentas C, C++, Python, SQL e etc.
 
 ## Matheus Henrique da Silva Apostulo
 Graduando em Ciência da Computação pela Faculdade de Computação e Informática da Universidade Presbiteriana Mackenzie. O curso está promovendo suas primeiras experiências na área da computação, porém, por estar no 4º semestre, suas primeiras perspectivas já começaram a se desenvolver, como exemplo, não só o interesse na área de Inteligência Artificial ao ingressar na LIGA IA&CD - Mackenzie, mas também em desenvolvimento web. 

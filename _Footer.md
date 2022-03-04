@@ -1,1 +1,1 @@
-[HOME](https://github.com/EliederSousa/404TRAINER/wiki)
+⁴⁰⁴ ᵗʳᵃᶦⁿᵉʳㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ[HOME](https://github.com/EliederSousa/404TRAINER/wiki)

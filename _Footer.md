@@ -1,1 +1,1 @@
-**404 TRAINER**
+[HOME](https://github.com/EliederSousa/404TRAINER/wiki)

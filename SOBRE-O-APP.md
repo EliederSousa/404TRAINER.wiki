@@ -1,3 +1,8 @@
+
+![serparator](https://user-images.githubusercontent.com/62557235/156682658-50990267-4c6b-4243-a23b-bd86c31aeeb8.png)
+
+
+
 **404 TRAINER** é um aplicativo que tem como objetivo fazer uma conexão entre frequentadores de academia com personal trainers, de forma que torne mais fácil o processo de achar um profissional adequado para seu perfil.
 
 > O aplicativo funciona como uma _rede de conexões_, semelhante com os aplicativos de direcionados aos cuidados do corpo, como por exemplo procurar um salão de beleza ou barbearia.

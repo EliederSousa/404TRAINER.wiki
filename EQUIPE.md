@@ -1,3 +1,6 @@
+
+***
+
 ## _Elieder_ Damasceno Sousa
 > ![_1646355552 91804_40](https://user-images.githubusercontent.com/62557235/156680335-18697305-255c-4bee-b66d-f3c42f32fdf6.png)
 
@@ -17,3 +20,5 @@ Graduando em Ciência da Computação pela Faculdade de Computação e Informát
 > ![_1646355950 29196_268](https://user-images.githubusercontent.com/62557235/156680499-a46dbb44-5d68-4c24-ad47-e556fd908516.png)
 
 Estudante de Ciência da Computação, cursando o 4º semestre na instituição de ensino Universidade Presbiteriana Mackenzie, unidade de Higienópolis - São Paulo, no período matutino. Formado em Técnico em Desenvolvimento de Sistemas pela ETEC de Cotia. Projetou sistemas desktop utilizando as ferramentas Java + SGBD MYSQL e C#, páginas web utilizando HTML, CSS, PHP e Javascript. Ministrou em 2019 na ETEC de Cotia um curso básico com função de ensino das bases HTML5/CSS ao público da região de Cotia/SP, aplicando métodos práticos para o entendimento e aprendizado dos estudos transmitidos ao social. Ministrou em 2018 na ETEC de Cotia um workshop aberto ao público da região de Cotia, aplicando o ensino da metodologia ágil: Open Up, utilizando de recursos visuais e atividades para a interação com o coletivo.
+
+***

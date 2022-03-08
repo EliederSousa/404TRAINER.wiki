@@ -10,14 +10,30 @@ Por fim, vale a pena ressaltar que, a questão da localidade para o serviço con
 
 ## ATIVIDADES DE NEGÓCIO
 Os clientes podem ter diversas atividades,como criar facilmente uma conta colocando suas preferências,visualizar os perfis dos personais disponíveis, 
-mandar mensagens aos personais a fim de sanar dúvidas e, por fim, agendar o seu treino com eles. 
+mandar mensagens aos personais a fim de sanar dúvidas e, por fim, agendar o seu treino com eles, combinar o local/academia escolhida, e realizar o pagamento. 
 
-Os personais, por sua vez, também podem criar contas, colocando suas formações e áreas específicas de trabalho direcionadas a tal tipo de resultado, porém, esse processo será mais rígido, terá que passar por avaliações para comprovar a veracidade dos dados apresentados, assim, garantindo segurança e integridade ao cliente. 
+Os personais, por sua vez, também podem criar contas, colocando suas formações e áreas específicas de trabalho direcionadas a tal tipo de resultado, porém, esse processo será mais rígido, terá que passar por avaliações para comprovar a veracidade dos dados apresentados, assim, garantindo segurança e integridade ao cliente. Assim, eles podem aceitar as propostas de agendamento, combinar o local/academia e receber o seu pagamento.
 
 Ainda sobre a questão das diversas informações fornecidas pelos personais trainers, vale a pena ressaltar que essas também são muito importantes para poder fazer uma associação aos clientes, tal como uma espécie de recomendação, de acordo com as preferências que são fornecidas pelos clientes.
-***
 
-## FLUXO DAS ATIVIDADES DE NEGÓCIO
-![DIAGRAMA2](https://user-images.githubusercontent.com/62557235/157303869-c3b00546-e5be-4874-acd0-82b1ae8cc5af.png)
+Resumindo em tópicos, temos:
+### CLIENTE
+* Faz o cadastro, informando dados pessoais e suas preferências.
+* Visualizar os personais cadastrados no aplicativo.
+* Solicitar agendamento com um personal escolhido.
+* Realizar pagamento para o profissional direto no aplicativo, confirmando o fim do treino.
+* Avaliar o profissional após o treino.
+* Reagendar consultas.
+
+### PERSONAL TRAINER
+* Faz o cadastro, informando dados pessoais e suas formações/experiências acadêmicas e profissionais.
+* Visualizar propostas de agendamento de treinos.
+* Aceitar ou recusar o agendamento de propostas.
+* Avaliar o cliente após o treino.
+* Receber o pagamento após confirmação de conclusão.
+
+### 404 TRAINER
+* Avalia os documentos fornecidos pelo Personal Trainer, comprovando sua integridade.
+* Notifica os atores dos treinos agendados.
 
 ***

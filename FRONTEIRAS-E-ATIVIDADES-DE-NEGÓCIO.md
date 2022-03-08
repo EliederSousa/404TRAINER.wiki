@@ -17,7 +17,7 @@ Os personais, por sua vez, também podem criar contas, colocando suas formaçõe
 Ainda sobre a questão das diversas informações fornecidas pelos personais trainers, vale a pena ressaltar que essas também são muito importantes para poder fazer uma associação aos clientes, tal como uma espécie de recomendação, de acordo com as preferências que são fornecidas pelos clientes.
 ***
 
-## CASOS DE USO BASE
+## FLUXO DAS ATIVIDADES DE NEGÓCIO
 ![DIAGRAMA2](https://user-images.githubusercontent.com/62557235/157303869-c3b00546-e5be-4874-acd0-82b1ae8cc5af.png)
 
 ***

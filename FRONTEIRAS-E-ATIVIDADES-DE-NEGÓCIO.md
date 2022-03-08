@@ -7,3 +7,7 @@ Além do cliente, teremos também os Personais Trainers, que também são de sum
 
 Por fim, vale a pena ressaltar que, a questão da localidade para o serviço contratado, fica por conta do cliente e Personal trainer.
 ***
+
+## ATIVIDADES DE NEGÓCIO
+
+***

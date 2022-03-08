@@ -3,3 +3,4 @@
 * [Home](https://github.com/EliederSousa/404-TRAINER/wiki)
 * [Equipe](https://github.com/EliederSousa/404TRAINER/wiki/EQUIPE)
 * [Sobre o APP](https://github.com/EliederSousa/404TRAINER/wiki/SOBRE-O-APP)
+* [Fronteiras e Atividades de Negócio](https://github.com/EliederSousa/404TRAINER/wiki/FRONTEIRAS-E-ATIVIDADES-DE-NEGÓCIO)

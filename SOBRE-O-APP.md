@@ -17,3 +17,8 @@ Nossa inspiração veio por conta da realidade vivenciada na busca de um persona
 
 
 ***
+
+## REFERÊNCIAS
+* HERRERA, Silvia. Procura por personal trainer teve aumento de 34% em 2021. Jornal Estadão, 18 jan, 2022. Disponível em: https://esportes.estadao.com.br/blogs/corrida-para-todos/procura-por-personal-trainer-teve-aumento-de-34-em-2021/. Acesso em: 03 mar, 2022.
+
+***

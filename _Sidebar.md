@@ -5,5 +5,5 @@
 * [Sobre o APP](https://github.com/EliederSousa/404TRAINER/wiki/SOBRE-O-APP)
 
 ### 𝗔𝗡𝗔𝗟𝗜𝗦𝗘 𝗗𝗘 𝗣𝗥𝗢𝗝𝗘𝗧𝗢
-* [Cenário de Negócio](https://github.com/EliederSousa/404TRAINER/wiki/CENÁRIO-DE-NEGÓCIO)
 * [Análise de Cenário](https://github.com/EliederSousa/404TRAINER/wiki/ANÁLISE-DE-CENÁRIO)
+* [Cenário de Negócio](https://github.com/EliederSousa/404TRAINER/wiki/CENÁRIO-DE-NEGÓCIO)

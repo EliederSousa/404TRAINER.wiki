@@ -4,3 +4,8 @@
 
 **Figura 2: Processo de negócio - Cadastro do Cliente**
 ![image](https://user-images.githubusercontent.com/16262291/157523538-151a6ad7-359e-4c9b-a49d-a1d6f762f408.png)
+
+
+**Figura 3: Processo de negócio - Solicitação de um Personal Trainer**
+![image](https://user-images.githubusercontent.com/16262291/157529797-d1f4c0c7-eac9-47f2-9987-c08d80138d03.png)
+

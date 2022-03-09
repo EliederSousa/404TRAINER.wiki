@@ -1,4 +1,5 @@
-
+***
+![loguinho2](https://user-images.githubusercontent.com/62557235/156682805-769bc45e-1dd8-4d04-9c26-c029267a78ed.png)
 Nossa inspiração veio por conta da realidade vivenciada na busca de um personal trainer durante a pandemia, e para reforçar, de acordo com o jornal Estadão: 
 > "2020, com 62% das pessoas desistindo de fazer atividades físicas no Brasil (dados da Fundação Oswaldo Cruz  em parceria com a Universidade Federal de Minas Gerais a Universidade Estadual de Campinas), porém esse cenário mudou em 2021. Dados do GetNinjas, maior aplicativo para contratação de serviços do país, indicam que a demanda por personal trainer aumentou mais de 25% no mês de novembro, em comparação com o mesmo período de 2020. E o crescimento anual foi de 34%".
 

@@ -9,3 +9,4 @@
 * [Cenário de Negócio](https://github.com/EliederSousa/404TRAINER/wiki/CENÁRIO-DE-NEGÓCIO)
 * [Especificação do Cenário](https://github.com/EliederSousa/404TRAINER/wiki/ESPECIFICA%C3%87%C3%83O-DE-CEN%C3%81RIO)
 * [Monetização do Aplicativo](https://github.com/EliederSousa/404TRAINER/wiki/MONETIZAÇÃO-DO-APLICATIVO)
+* [Caso de uso] (https://github.com/EliederSousa/404TRAINER/wiki/CASO-DE-USO)

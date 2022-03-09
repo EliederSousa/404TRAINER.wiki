@@ -1,0 +1,15 @@
+
+Nossa inspiração veio por conta da realidade vivenciada na busca de um personal trainer durante a pandemia, e para reforçar, de acordo com o jornal Estadão: 
+> "2020, com 62% das pessoas desistindo de fazer atividades físicas no Brasil (dados da Fundação Oswaldo Cruz  em parceria com a Universidade Federal de Minas Gerais a Universidade Estadual de Campinas), porém esse cenário mudou em 2021. Dados do GetNinjas, maior aplicativo para contratação de serviços do país, indicam que a demanda por personal trainer aumentou mais de 25% no mês de novembro, em comparação com o mesmo período de 2020. E o crescimento anual foi de 34%".
+
+por _SILVIA HERREIRA_ em **18 de janeiro de 2022**.
+
+Dessa forma, analisando o cenário, um aplicativo para as pessoas que buscam personal trainer seria ótimo para conectar os dois tipos de usuários, frequentadores da academia e personal trainers.
+
+
+***
+
+## REFERÊNCIAS
+* HERRERA, Silvia. Procura por personal trainer teve aumento de 34% em 2021. Jornal Estadão, 18 jan, 2022. Disponível em: https://esportes.estadao.com.br/blogs/corrida-para-todos/procura-por-personal-trainer-teve-aumento-de-34-em-2021/. Acesso em: 03 mar, 2022.
+
+***

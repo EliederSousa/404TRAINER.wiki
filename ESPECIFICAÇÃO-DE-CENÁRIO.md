@@ -3,4 +3,4 @@
 
 
 **Figura 2: Processo de negócio - Cadastro do Cliente**
-![image](https://user-images.githubusercontent.com/16262291/157523280-7053673a-b99b-47f8-8708-aa2443666847.png)
+![image](https://user-images.githubusercontent.com/16262291/157523538-151a6ad7-359e-4c9b-a49d-a1d6f762f408.png)

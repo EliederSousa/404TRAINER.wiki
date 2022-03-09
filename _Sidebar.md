@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/EliederSousa/404-TRAINER/wiki)
 * [Equipe](https://github.com/EliederSousa/404TRAINER/wiki/EQUIPE)
-* [Sobre o APP](https://github.com/EliederSousa/404TRAINER/wiki/SOBRE-O-APP)
+* [Sobre o APP e Análise de Cenário](https://github.com/EliederSousa/404TRAINER/wiki/SOBRE-O-APP-E-ANÁLISE-DE-CENÁRIO)
 
 ### 𝗔𝗡𝗔𝗟𝗜𝗦𝗘 𝗗𝗘 𝗣𝗥𝗢𝗝𝗘𝗧𝗢
 * [Cenário de Negócio](https://github.com/EliederSousa/404TRAINER/wiki/CENÁRIO-DE-NEGÓCIO)

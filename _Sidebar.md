@@ -7,4 +7,5 @@
 ### 𝗔𝗡𝗔𝗟𝗜𝗦𝗘 𝗗𝗘 𝗣𝗥𝗢𝗝𝗘𝗧𝗢
 * [Análise de Cenário](https://github.com/EliederSousa/404TRAINER/wiki/ANÁLISE-DE-CENÁRIO)
 * [Cenário de Negócio](https://github.com/EliederSousa/404TRAINER/wiki/CENÁRIO-DE-NEGÓCIO)
+* [Especificação do Cenário](https://github.com/EliederSousa/404TRAINER/wiki/ESPECIFICA%C3%87%C3%83O-DE-CEN%C3%81RIO)
 * [Monetização do Aplicativo](https://github.com/EliederSousa/404TRAINER/wiki/MONETIZAÇÃO-DO-APLICATIVO)

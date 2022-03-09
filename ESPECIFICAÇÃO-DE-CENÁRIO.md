@@ -1,2 +1,2 @@
 **Figura 1: Processo de negócio - Cadastro do Personal Trainer**
-![image](https://user-images.githubusercontent.com/16262291/157520080-f3ab2e04-1eea-4237-a835-3c7f06fffb03.png)
+![image](https://user-images.githubusercontent.com/16262291/157522078-b1ff54e5-cf1d-4e7a-884b-42465916261f.png)

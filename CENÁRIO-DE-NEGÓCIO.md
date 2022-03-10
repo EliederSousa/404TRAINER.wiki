@@ -32,7 +32,10 @@ Resumindo em tópicos, temos:
 * Recebe o pagamento após confirmação de conclusão.
 
 > ### 404 TRAINER
+* Realiza o cadastro de clientes e Personal Trainers.
 * Avalia os documentos fornecidos pelo Personal Trainer, comprovando sua integridade.
+* Faz a avaliação das preferências dos clientes e formações dos Personais, de forma a cruzar as informações relacionadas.
+* Recomenda os perfis dos personais aos clientes com base nas informações previamente relacionadas.
 * Notifica os clientes e personais dos treinos agendados.
 * Gerencia o pagamento.
 ***

@@ -8,7 +8,7 @@ Cursando o 4º semestre do curso de Ciência da Computação pela Universidade P
 ## _José_ Eduardo Bernardino Jorge
 > ![_1646356328 35196_25](https://user-images.githubusercontent.com/62557235/156680473-27e1adbb-4f9f-4820-92fe-b7d76eb2df92.png)
 
-Atualmente cursando o 4° semestre de Ciência da Computação na Universidade Presbiteriana Mackenzie (UPM) Higienópolis - São Paulo. Foi um dos participantes da equipe de robótica(EV3 e NXT) na escola em que estudou os períodos do ensino fundamental e ensino médio. Cria pequenos projetos acadêmicos utilizando as ferramentas C, C++, Python, SQL e etc.
+Atualmente cursando o 4° semestre de Ciência da Computação na Universidade Presbiteriana Mackenzie (UPM) Higienópolis - São Paulo. Fui um dos participantes da equipe de robótica(EV3 e NXT) na escola em que estudei nos períodos do ensino fundamental e ensino médio. Crio pequenos projetos acadêmicos utilizando as ferramentas C, C++, Python, SQL e etc.
 
 ## _Matheus_ Henrique da Silva Apostulo
 > ![_1646356468 08453_107](https://user-images.githubusercontent.com/62557235/156680489-014ba834-b126-4882-840e-94f868192b8a.png)

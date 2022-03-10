@@ -7,7 +7,7 @@ Nossa inspiração veio por conta da realidade vivenciada na busca de um persona
 
 por _SILVIA HERREIRA_ em **18 de janeiro de 2022**.
 
-Dessa forma, analisando o cenário, um aplicativo para as pessoas que buscam personal trainer seria ótimo para conectar os dois tipos de usuários, frequentadores da academia e personal trainers.
+Dessa forma, analisando o cenário, um ambiente específico para as pessoas que buscam personal trainer seria ótimo para conectar os dois tipos de usuários, frequentadores da academia e personal trainers. 
 
 
 ***

@@ -9,4 +9,5 @@
 
 > Após escolher seu personal trainer, você poderá agendar treinos, pagar pelo próprio aplicativo(preço de serviço fornecido pelo profissional + [5% de taxa inclusa do aplicativo](https://github.com/EliederSousa/404TRAINER/wiki/MONETIZAÇÃO-DO-APLICATIVO)), reagendar e os avaliá-los.
 
+> O cliente, além de poder se cadastrar na empresa com suas preferências, também poderá escolher seu personal trainer, agendar e reagendar treinos, pagar pela própria rede da empresa (preço de serviço fornecido pelo profissional + [5% de taxa inclusa do aplicativo](https://github.com/EliederSousa/404TRAINER/wiki/MONETIZAÇÃO-DO-APLICATIVO)) e avaliar os personais. 
 ***

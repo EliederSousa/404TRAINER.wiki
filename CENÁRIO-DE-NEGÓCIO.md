@@ -9,28 +9,27 @@ Por fim, vale a pena ressaltar que, a questão da localidade para o serviço con
 ***
 
 ## ATIVIDADES DE NEGÓCIO
-Os clientes podem ter diversas atividades,como criar facilmente uma conta colocando suas preferências,visualizar os perfis dos personais disponíveis, 
-mandar mensagens aos personais a fim de sanar dúvidas e, por fim, agendar o seu treino com eles, combinar o local/academia escolhida, e realizar o pagamento. 
+Os clientes podem ter diversas atividades, como se cadastrar na empresa colocando suas preferências, visualizar os perfis dos personais disponíveis, e, por fim, agendar o seu treino com eles, combinar a local/academia escolhida, e realizar o pagamento. 
 
-Os personais, por sua vez, também podem criar contas, colocando suas formações e áreas específicas de trabalho direcionadas a tal tipo de resultado, porém, esse processo será mais rígido, terá que passar por avaliações para comprovar a veracidade dos dados apresentados, assim, garantindo segurança e integridade ao cliente. Essa avaliação será feita por uma I.A que tem como função achar o CREF(registro para poder atuar como educador físico) cadastrado no CONFEF(Conselho Federal de Intervenção do Profissional de Educação Física). Assim, eles podem aceitar as propostas de agendamento, combinar o local/academia e receber o seu pagamento.
+Os personais, por sua vez, também podem se cadastrar, colocando suas formações e áreas específicas de trabalho direcionadas a tal tipo de resultado, porém, esse processo será mais rígido, terá que passar por avaliações para comprovar a veracidade dos dados apresentados, assim, garantindo segurança e integridade ao cliente. Essa avaliação será feita pela nossa empresa da seguinte forma, iremos procurar o CREF(registro para poder atuar como educador físico) cadastrado no CONFEF(Conselho Federal de Intervenção do Profissional de Educação Física). Assim, eles podem aceitar as propostas de agendamento, combinar o local/academia e receber o seu pagamento. 
 
 Ainda sobre a questão das diversas informações fornecidas pelos personais trainers, vale a pena ressaltar que essas também são muito importantes para poder fazer uma associação aos clientes, tal como uma espécie de recomendação, de acordo com as preferências que são fornecidas pelos clientes.
 
 Resumindo em tópicos, temos:
 > ### CLIENTE
 * Faz o cadastro, informando dados pessoais e suas preferências.
-* Visualizar os personais cadastrados no aplicativo.
-* Solicitar agendamento com um personal escolhido.
-* Realizar pagamento para o profissional direto no aplicativo, confirmando o fim do treino.
-* Avaliar o profissional após o treino.
-* Reagendar consultas.
+* Tem acesso aos personais cadastrados na empresa.
+* Solicita agendamento com um personal escolhido.
+* Realiza pagamento para o profissional através da empresa, confirmando o fim do treino.
+* Avalia o profissional após o treino (essa avaliação influencia no cadastro do personal na empresa).
+* Reagenda consultas.
 
 > ### PERSONAL TRAINER
 * Faz o cadastro, informando dados pessoais e suas formações/experiências acadêmicas e profissionais.
-* Visualizar propostas de agendamento de treinos.
-* Aceitar ou recusar o agendamento de propostas.
-* Avaliar o cliente após o treino.
-* Receber o pagamento após confirmação de conclusão.
+* Visualiza propostas de agendamento de treinos.
+* Aceita ou recusa o agendamento de propostas.
+* Avalia o cliente após o treino (essa avaliação também influencia no cadastro do cliente na empresa).
+* Recebe o pagamento após confirmação de conclusão.
 
 > ### 404 TRAINER
 * Avalia os documentos fornecidos pelo Personal Trainer, comprovando sua integridade.

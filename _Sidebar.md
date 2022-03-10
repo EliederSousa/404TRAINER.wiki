@@ -8,5 +8,5 @@
 * [Análise de Cenário](https://github.com/EliederSousa/404TRAINER/wiki/ANÁLISE-DE-CENÁRIO)
 * [Cenário de Negócio](https://github.com/EliederSousa/404TRAINER/wiki/CENÁRIO-DE-NEGÓCIO)
 * [Especificação do Cenário](https://github.com/EliederSousa/404TRAINER/wiki/ESPECIFICA%C3%87%C3%83O-DE-CEN%C3%81RIO)
-* [Monetização do Aplicativo](https://github.com/EliederSousa/404TRAINER/wiki/MONETIZAÇÃO-DO-NEGÓCIO)
+* [Monetização do Negócio](https://github.com/EliederSousa/404TRAINER/wiki/MONETIZAÇÃO-DO-NEGÓCIO)
 * [Caso de Uso](https://github.com/EliederSousa/404TRAINER/wiki/CASO-DE-USO)

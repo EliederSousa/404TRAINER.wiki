@@ -33,6 +33,7 @@ Resumindo em tópicos, temos:
 
 > ### 404 TRAINER
 * Avalia os documentos fornecidos pelo Personal Trainer, comprovando sua integridade.
-* Notifica os atores dos treinos agendados.
+* Notifica os clientes e personais dos treinos agendados.
+* Gerencia o pagamento.
 ***
 

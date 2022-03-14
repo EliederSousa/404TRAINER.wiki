@@ -7,5 +7,5 @@
 
 
 **Figura 3: Processo de negócio - Solicitação de um Personal Trainer**
-![image](https://user-images.githubusercontent.com/16262291/157529797-d1f4c0c7-eac9-47f2-9987-c08d80138d03.png)
+![unknown](https://user-images.githubusercontent.com/73514316/158241322-7e423dc9-ca75-4b75-aa10-d6a6b300aef5.png)
 

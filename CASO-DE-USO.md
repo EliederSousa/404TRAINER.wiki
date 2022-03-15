@@ -1,3 +1,4 @@
 ***
-### DIAGRAMA TESTE
-![DIAGRAMA2](https://user-images.githubusercontent.com/62557235/157303869-c3b00546-e5be-4874-acd0-82b1ae8cc5af.png)
+### DIAGRAMA DE CASOS DE USO
+![Diagrama de caso de uso](https://user-images.githubusercontent.com/73514316/158451452-b6959bdb-2118-4912-b962-499303f55dc1.png)
+

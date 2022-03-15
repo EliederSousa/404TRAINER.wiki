@@ -21,7 +21,7 @@ Resumindo em tópicos, temos:
 * Tem acesso aos personais cadastrados na aplicação.
 * Solicita agendamento com um personal escolhido.
 * Realiza pagamento para o profissional através da aplicação, confirmando o fim do treino.
-* Avalia o profissional após o treino (essa avaliação influencia no cadastro do personal na aplicação).
+* Avalia o profissional após o treino (essa avaliação influencia no cadastro do personal na empresa).
 * Reagenda consultas.
 
 > ### PERSONAL TRAINER

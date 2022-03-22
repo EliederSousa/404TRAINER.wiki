@@ -1,6 +1,7 @@
 ***
 ## DIAGRAMA DE CASOS DE USO
-![Diagrama de caso de uso 21 03](https://user-images.githubusercontent.com/73514316/159389839-2fe0b9c7-5b86-4e4f-ac1c-3caff62377f4.jpg)
+![Diagrama de caso de uso 21 03](https://user-images.githubusercontent.com/73514316/159390006-36e965a2-f67a-468d-a746-51275a588bc2.jpg)
+
 
 
 

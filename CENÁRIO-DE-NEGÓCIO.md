@@ -20,7 +20,7 @@ Resumindo em tópicos, temos:
 * Faz o cadastro, informando dados pessoais e suas preferências.
 * Tem acesso aos personais cadastrados na aplicação.
 * Solicita agendamento com um personal escolhido.
-* Realiza pagamento para o profissional através da aplicação, confirmando o fim do treino.
+* Realiza pagamento para o profissional através da empresa, confirmando o fim do treino e o fechamento da solicitação.
 * Avalia o profissional após o treino (essa avaliação influencia no cadastro do personal na empresa).
 * Reagenda consultas.
 

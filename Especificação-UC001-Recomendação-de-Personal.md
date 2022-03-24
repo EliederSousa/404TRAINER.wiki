@@ -10,7 +10,7 @@ Autor: Matheus Henrique da Silva Apostulo
 | Sumário | Permitir que o cliente seja recomendado com uma lista de personal trainers<br />com base em suas preferências |
 | Complexidade | Fácil |
 | Pré-Condições | Cliente deve estar logado em sua conta |
-| Pós-Condições | Cliente aceita a recomendação do sistema ou rejeita |
+| Pós-Condições | Parte para solicitação do personal |
 | Pontos de Inclusão | Não há |
 | Pontos de Extensão | Não há |
 

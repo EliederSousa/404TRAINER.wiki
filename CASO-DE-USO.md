@@ -3,9 +3,6 @@
 
 ## DIAGRAMA DE CASOS DE USO
 ![ankmskljças](https://user-images.githubusercontent.com/62557235/159976608-40c82a4a-84c0-42d5-9d61-68a95de3402e.png)
-<Br />
-<Br />
-<Br />
 ***
 
 ## DICIONÁRIO DE DADOS
@@ -16,7 +13,6 @@
 | Nome do cliente | Varchar | Nome do cliente atribuido a esse código de identificação.|
 |CPF | Int|CPF para comprovar a autenticidade a existência do cliente. |
 |Foto| BLOB | Foto para ter a identificação visual do cliente.|
-<Br />
 ***
 
 ### PERSONAL TRAINER
@@ -27,7 +23,6 @@
 |CREF | Varchar |Documento para validar a autenticidade do profissional.|
 |CPF |Int |Documento para reforçar a validação do Personal no sistema.|
 |Foto| BLOB | Foto para cadastrar a imagem visual do Personal no sistema.|
-<Br />
 ***
 
 ### SOLICITA PERSONAL
@@ -37,7 +32,6 @@
 |Nome do cliente | Varchar | Nome do cliente atribuído a esse código de identificação para a confirmação.|
 |Código de identificação do Personal Trainer | Int | Código que irá identificar o Personal Trainer solicitado. |
 |Nome do Personal | Varchar |Nome do personal atribuído a esse código de identificação.|
-<Br />
 ***
 
 ### MANDA MENSAGEM
@@ -48,7 +42,6 @@
 |Código de identificação do Personal Trainer | Int | Obtém o Código do Personal que o cliente quer enviar a mensagem.  |
 |Nome do Personal | Varchar |Obtém o nome do personal para poder confirmar com o código.|
 |CREF | Int |Número do documento de certificação do personal estará a mostra para o cliente de forma que haja uma maior segurança e confiança na marcação do treino.|
-<Br />
 ***
 
 ### CADASTRA PERSONAL
@@ -58,7 +51,6 @@
 |Nome do Personal | Varchar |Obtém o nome do personal para associar ao código.|
 | Número do CREF | Int |Número do Documento de certificação do personal (CREF)|
 |Documento CREF| Varchar |Documento para a comprovação do número do CREF fornecido pelo Personal (Varchar pois será um link que encaminhará ao documento).|
-<Br />
 ***
 
 ### GERENCIA PAGAMENTO
@@ -69,7 +61,6 @@
 |Código de identificação do Personal | Int |Obtém o Código do Personal que vai obter o pagamento.|
 |Nome do Personal| Varchar |Nome do personal atribuido a esse código de identificação dado.|
 |Valor combinado| Float |Valor do treino que foi estabelecido pelo personal trainer.|
-<Br />
 ***
 
 ### RECOMENDA PERSONAL

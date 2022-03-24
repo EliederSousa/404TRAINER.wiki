@@ -1,6 +1,8 @@
 ***
 ## DIAGRAMA DE CASOS DE USO
 ![ankmskljças](https://user-images.githubusercontent.com/62557235/159976608-40c82a4a-84c0-42d5-9d61-68a95de3402e.png)
+<Br />
+<Br />
 
 ## DICIONÁRIO DE DADOS
 ### CLIENTE

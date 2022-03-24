@@ -4,21 +4,68 @@
 
 ## DICIONÁRIO DE DADOS
 ### CLIENTE
-![Dicionário de dados (cliente) 24 03](https://user-images.githubusercontent.com/73514316/159977966-13485e45-76ea-4cf3-841e-0bdf61e9087f.jpg)
-
+|Dado | Tipo de Dado | Descrição |
+| --- | --- | --- |
+| Código de identificação do cliente | Int | Código que irá identificar o cliente. |
+| Nome do cliente | Varchar | Nome do cliente atribuido a esse código de identificação.|
+|CPF | Int|CPF para comprovar a autenticidade a existência do cliente. |
+|Foto| BLOB | Foto para ter a identificação visual do cliente.|
+<Br />
 
 ### PERSONAL TRAINER
-![Dicionário Dados - Personal Trainer](https://user-images.githubusercontent.com/73514316/159978629-d2c233da-29fc-4524-8445-d35343dcf2ad.jpg)
-
-
-### SOLICITAR PERSONAL
-![Dicionário - Solicitar Personal 24 03](https://user-images.githubusercontent.com/73514316/159978384-69d85482-202f-46f6-a0b5-bac8cc5b406d.jpg)
-
-### MANDAR MENSAGEM
-![image](https://user-images.githubusercontent.com/73514316/159979386-c27ea950-0689-4722-91c1-4026a672621d.png)
-
-| ASKDASKDJH KJA | LSAKDJASLKJD | LKDAJKLSAJD |
+|Dado | Tipo de Dado | Descrição |
 | --- | --- | --- |
-| 1 | 2 | 3 |
+| Código de identificação do personal trainer | Int | Código que irá identificar o Personal Trainer. |
+| Nome do Personal | Varchar |Nome do personal atribuido a esse código de identificação.|
+|CREF | Varchar |Documento para validar a autenticidade do profissional.|
+|CPF |Int |Documento para reforçar a validação do Personal no sistema.|
+|Foto| BLOB | Foto para cadastrar a imagem visual do Personal no sistema.|
+<Br />
+
+### SOLICITA PERSONAL
+|Dado | Tipo de Dado | Descrição |
+| --- | --- | --- |
+|Código de identificação do cliente | Int | Código que irá identificar o cliente. |
+|Nome do cliente | Varchar | Nome do cliente atribuído a esse código de identificação.|
+|Código de identificação do Personal Trainer | Int | Código que irá identificar o Personal Trainer. |
+|Nome do Personal | Varchar |Nome do personal atribuído a esse código de identificação.|
+<Br />
+
+### MANDA MENSAGEM
+|Dado | Tipo de Dado | Descrição |
+| --- | --- | --- |
+|Código de identificação do cliente | Int | Obtém o Código do cliente.  |
+|Nome do cliente | Varchar | Obtém o nome do cliente para poder validar com o código.|
+|Código de identificação do Personal Trainer | Int | Obtém o Código do Personal que o cliente quer enviar a mensagem.  |
+|Nome do Personal | Varchar |Obtém o nome do personal para poder confirmar com o código.|
+|CREF | Int |Número do documento de certificação do personal estará a mostra para o cliente de forma que haja uma maior segurança e confiança na marcação do treino.|
+<Br />
+
+### CADASTRA PERSONAL
+|Dado | Tipo de Dado | Descrição |
+| --- | --- | --- |
+|Código de identificação do Personal Trainer | Int | Atribui um código de identificação ao Personal Trainer. |
+|Nome do Personal | Varchar |Obtém o nome do personal para associar ao código.|
+| Número do CREF | Int |Número do Documento de certificação do personal (CREF)|
+|Documento CREF| Varchar |Documento para a comprovação do número do CREF fornecido pelo Personal (Varchar pois será um link que encaminhará ao documento).|
+
+### GERENCIA PAGAMENTO
+|Dado | Tipo de Dado | Descrição |
+| --- | --- | --- |
+|Código de identificação do cliente | Int | Obtém o Código do cliente que fará pagamento.  |
+|Nome do cliente| Varchar |Obtém o nome do cliente para poder validar com o código dado.|
+|Código de identificação do Personal | Int |Obtém o Código do Personal que vai obter o pagamento.|
+|Nome do Personal| Varchar |Nome do personal atribuido a esse código de identificação dado.|
+|Valor combinado| Float |Valor do treino que foi estabelecido pelo personal trainer.|
+<Br />
+
+### RECOMENDA PERSONAL
+|Dado | Tipo de Dado | Descrição |
+| --- | --- | --- |
+|Código de identificação do cliente | Int | Obtém o Código do cliente para extrair as suas preferências do perfil. |
+|Nome do cliente| Varchar |Obtém o nome do cliente para poder validar com o código dado.|
+|Código de identificação do Personal | Int |Obtém o Código do Personal que vai obter o pagamento.|
+|Nome do Personal| Varchar |Nome do personal atribuido a esse código de identificação dado.|
+|Número do CREF do Personal| Int |Número do Documento de certificação do personal (CREF) de forma que o cliente tenha confiança na recomendação.|
 
 

@@ -12,7 +12,7 @@
 * [Caso de Uso](https://github.com/EliederSousa/404TRAINER/wiki/CASO-DE-USO)
 
 ### **ESPECIFICAÇÃO DE CASOS DE USO**
-* [Especificação UC001 Recomendação de Personal](https://github.com/EliederSousa/404TRAINER/wiki/ESPECIFICA%C3%87%C3%83O-DE-CASOS-DE-USO)
+* [Especificação UC001 Recomendação de Personal](https://github.com/EliederSousa/404TRAINER/wiki/Especifica%C3%A7%C3%A3o-UC001-Recomenda%C3%A7%C3%A3o-de-Personal)
 * [Especificação UC002 Solicitação de um Personal Trainer]()
 * [Especificação UC003 Cadastro do Personal Trainer]()
 * [Especificação UC004 Gerenciamento de Pagamento]()

@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/16262291/159993880-e8f96da7-1eda-41ee-8fa6-7dc0280e53ec.png)
+![image](https://user-images.githubusercontent.com/16262291/159993957-f9577abe-f3bb-4146-98d2-0ec2b934fde5.png)
 
 ### Casos de Uso de Recomendação de Personal
 

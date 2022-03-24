@@ -14,6 +14,10 @@
 ### SOLICITAR PERSONAL
 ![Dicionário - Solicitar Personal 24 03](https://user-images.githubusercontent.com/73514316/159978384-69d85482-202f-46f6-a0b5-bac8cc5b406d.jpg)
 
+### MANDAR MENSAGEM
+![image](https://user-images.githubusercontent.com/73514316/159979386-c27ea950-0689-4722-91c1-4026a672621d.png)
+
+
 
 
 

@@ -1,3 +1,4 @@
+***
 ![loguinho2](https://user-images.githubusercontent.com/62557235/156682805-769bc45e-1dd8-4d04-9c26-c029267a78ed.png)
 
 **Figura 1: Processo de negócio - Cadastro do Personal Trainer**
@@ -11,3 +12,4 @@
 **Figura 3: Processo de negócio - Solicitação de um Personal Trainer**
 ![Solicitação Personal](https://user-images.githubusercontent.com/73514316/158241593-519cf7d4-cd93-48ea-88b7-61e0cfd4948f.jpg)
 
+***

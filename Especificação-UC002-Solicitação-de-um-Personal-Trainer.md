@@ -1,3 +1,5 @@
+Autor: José Eduardo Bernardino Jorge
+
 ![image](https://user-images.githubusercontent.com/16262291/159995551-1d733357-d94d-4be2-b350-1009095f9d26.png)
 
 

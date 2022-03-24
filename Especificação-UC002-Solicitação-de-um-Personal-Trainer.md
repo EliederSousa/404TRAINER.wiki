@@ -11,7 +11,7 @@ Autor: José Eduardo Bernardino Jorge
 | Sumário | Permitir que o cliente solicite um personal trainer ao sistema<br /> e ambas as partes aceitem a relação |
 | Complexidade | Alta |
 | Pré-Condições | Cliente deve estar logado em sua conta |
-| Pós-Condições | Não há|
+| Pós-Condições | Parte para o pagamento |
 | Pontos de Inclusão | Não há |
 | Pontos de Extensão | Não há |
 

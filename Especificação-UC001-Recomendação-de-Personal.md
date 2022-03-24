@@ -1,3 +1,5 @@
+Autor: Matheus Henrique da Silva Apostulo
+
 ![image](https://user-images.githubusercontent.com/16262291/159993957-f9577abe-f3bb-4146-98d2-0ec2b934fde5.png)
 
 ### Casos de Uso de Recomendação de Personal

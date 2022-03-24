@@ -11,6 +11,8 @@
 | Pontos de Extensão | Não há |
 
 
+***
+
 
 ### Fluxo Principal
 
@@ -18,6 +20,10 @@
 | --- | --- |
 | 1. Sistema recomenda personal trainer de acordo com o perfil; | 2. Cliente é notificado da recomendação;<br />3. Cliente visualiza a recomendação;<br /> |
 | 4. Sistema é notificado da aceitação | |
+
+
+***
+
 
 ### Fluxo Alternativo
 | Ações do Sistema | Ações do Ator |

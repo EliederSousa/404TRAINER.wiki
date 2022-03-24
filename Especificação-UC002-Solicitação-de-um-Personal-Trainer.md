@@ -7,11 +7,11 @@ Autor: José Eduardo Bernardino Jorge
 
 |     | Solicitação de Personal |
 | --- | --- |
-| Atores | Principal: Cliente <br />Secundário: 404 Trainer |
-| Sumário | Permitir que o cliente solicite um personal trainer ao sistema |
-| Complexidade | Média |
+| Atores | Principal: Cliente <br />Secundário: 404 Trainer<br />Secundário: Personal Trainer |
+| Sumário | Permitir que o cliente solicite um personal trainer ao sistema<br /> e ambas as partes aceitem a relação |
+| Complexidade | Alta |
 | Pré-Condições | Cliente deve estar logado em sua conta |
-| Pós-Condições | Cliente aceita a recomendação do sistema ou rejeita |
+| Pós-Condições | Cliente aceita o personal trainer escolhido ou rejeita |
 | Pontos de Inclusão | Não há |
 | Pontos de Extensão | Não há |
 
@@ -21,11 +21,10 @@ Autor: José Eduardo Bernardino Jorge
 
 ### Fluxo Principal
 
-| Ações do Sistema | Ações do Ator |
+| Ações do Ator | Ações do Sistema |
 | --- | --- |
-| 1. Sistema recomenda personal trainer de acordo com o perfil; | 2. Cliente é notificado da recomendação;<br />3. Cliente visualiza a recomendação;<br /> |
-| 4. Sistema é notificado da aceitação | |
-
+| 1. Cliente solicita um personal trainer | 2. Sistema é notificado da solicitação<br />3. Sistema avalia o perfil do cliente<br />4. Sistema busca pela recomendação de um personal trainer<br />5. Sistema mostra os personal trainers encontrados |
+| 6. Cliente é notificado com a lista de personal trainers<br />7. Cliente aceita a opção do personal trainer<br />8. Personal trainer é notificado
 
 ***
 

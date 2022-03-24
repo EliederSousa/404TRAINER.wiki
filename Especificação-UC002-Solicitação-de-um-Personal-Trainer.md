@@ -30,12 +30,12 @@ Autor: José Eduardo Bernardino Jorge
 
 
 ### Fluxo Alternativo 1 - Cliente não aceita recomendação
-| Ações do Sistema | Ações do Ator |
+| Ações do Ator | Ações do Sistema |
 | --- | --- |
 | 7. Cliente não aceita a recomendação | 8. Sistema busca pela recomendação de um personal trainer |
 
 ### Fluxo Alternativo 2 - Personal trainer não aceita cliente
-| Ações do Sistema | Ações do Ator |
+| Ações do Ator | Ações do Sistema |
 | --- | --- |
 | 10. Personal trainer não aceita o cliente | 11. Sistema busca pela recomendação de um personal trainer |
  

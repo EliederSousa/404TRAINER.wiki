@@ -1,8 +1,12 @@
-Autor: Matheus Henrique da Silva Apostulo
+***
+![loguinho2](https://user-images.githubusercontent.com/62557235/156682805-769bc45e-1dd8-4d04-9c26-c029267a78ed.png)
+
+## AUTOR: MATHEUS HENRIQUE DA SILVA APOSTULO
 
 ![image](https://user-images.githubusercontent.com/16262291/159993957-f9577abe-f3bb-4146-98d2-0ec2b934fde5.png)
+***
 
-### Casos de Uso de Recomendação de Personal
+## CASOS DE USO DE RECOMENDAÇÃO DE PERSONAL
 
 |     | Recomendação de Personal |
 | --- | --- |
@@ -18,18 +22,17 @@ Autor: Matheus Henrique da Silva Apostulo
 ***
 
 
-### Fluxo Principal
+### FLUXO PRINCIPAL
 
 | Ações do Sistema | Ações do Ator |
 | --- | --- |
 | 1. Sistema recomenda personal trainer de acordo com o perfil; | 2. Cliente é notificado da recomendação;<br />3. Cliente visualiza a recomendação;<br /> |
 | 4. Sistema é notificado da aceitação | |
-
-
 ***
 
 
-### Fluxo Alternativo
+### FLUXO ALTERNATIVO
 | Ações do Sistema | Ações do Ator |
 | --- | --- |
 | 5. Sistema é notificado | |
+***

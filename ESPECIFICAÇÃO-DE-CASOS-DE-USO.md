@@ -21,4 +21,5 @@
 
 ### Fluxo Alternativo
 | Ações do Sistema | Ações do Ator |
+| --- | --- |
 | 5. Sistema é notificado | |

@@ -1,12 +1,6 @@
 ***
 ## DIAGRAMA DE CASOS DE USO
-![ankmskljças](https://user-images.githubusercontent.com/62557235/159973059-2efed188-2028-468b-9be0-7f04f6c693c7.png)
-
-
-
-
-
-
+![ankmskljças](https://user-images.githubusercontent.com/62557235/159976608-40c82a4a-84c0-42d5-9d61-68a95de3402e.png)
 
 ## DICIONÁRIO DE DADOS
 ### USUÁRIO DE ACADEMIA

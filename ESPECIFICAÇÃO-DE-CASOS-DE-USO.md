@@ -2,8 +2,7 @@
 
 |     | Recomendação de Personal |
 | --- | --- |
-| Atores | Principal: 404 Trainer
-Secundário: Cliente |
+| Atores | Principal: 404 Trainer |
 | Sumário | Permitir que o cliente seja recomendado com uma lista de personal trainers com base em suas preferências |
 | Complexidade | Média |
 | Pré-Condições | Cliente deve estar logado em sua conta |

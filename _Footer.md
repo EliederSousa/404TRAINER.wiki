@@ -1,1 +1,1 @@
-© 𝟰𝟬𝟰 𝗧𝗥𝗔𝗜𝗡𝗘𝗥ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ[HOME](https://github.com/EliederSousa/404TRAINER/wiki)
+© 𝟰𝟬𝟰 𝗧𝗥𝗔𝗜𝗡𝗘𝗥 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ[HOME](https://github.com/EliederSousa/404TRAINER/wiki)

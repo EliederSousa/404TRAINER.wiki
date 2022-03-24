@@ -8,10 +8,12 @@
 
 
 ### PERSONAL TRAINER
-![Dicionário - Personal](https://user-images.githubusercontent.com/73514316/158722143-1de45c55-4c11-4340-a04d-dab253eb2f1f.jpg)
+![Dicionário Dados - Personal Trainer](https://user-images.githubusercontent.com/73514316/159978629-d2c233da-29fc-4524-8445-d35343dcf2ad.jpg)
+
 
 ### SOLICITAR PERSONAL
-![Dicionário - Solicitar Personal 24 03](https://user-images.githubusercontent.com/73514316/159977985-474dc146-d99b-4fa1-8036-56a36d5ddcce.jpg)
+![Dicionário - Solicitar Personal 24 03](https://user-images.githubusercontent.com/73514316/159978384-69d85482-202f-46f6-a0b5-bac8cc5b406d.jpg)
+
 
 
 

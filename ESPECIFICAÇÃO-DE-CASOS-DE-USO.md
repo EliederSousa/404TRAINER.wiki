@@ -17,4 +17,4 @@
 | Ações do Sistema | Ações do Ator |
 | --- | --- |
 | 1. Sistema recomenda personal trainer de acordo com o perfil; | 2. Cliente é notificado da recomendação;<br />3. Cliente visualiza a recomendação;<br /> |
-| Sistema é notificado da aceitação | |
+| 4. Sistema é notificado da aceitação | |

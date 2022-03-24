@@ -1,10 +1,10 @@
-### 𝟰𝟬𝟰 𝗧𝗥𝗔𝗜𝗡𝗘𝗥
+### **404 TRAINER**
 
 * [Home](https://github.com/EliederSousa/404-TRAINER/wiki)
 * [Equipe](https://github.com/EliederSousa/404TRAINER/wiki/EQUIPE)
 * [Sobre o Negócio](https://github.com/EliederSousa/404TRAINER/wiki/SOBRE-O-NEGÓCIO)
 
-### 𝗔𝗡𝗔𝗟𝗜𝗦𝗘 𝗗𝗘 𝗣𝗥𝗢𝗝𝗘𝗧𝗢
+### **ANÁLISE DE PROJETO**
 * [Análise de Cenário](https://github.com/EliederSousa/404TRAINER/wiki/ANÁLISE-DE-CENÁRIO)
 * [Cenário de Negócio](https://github.com/EliederSousa/404TRAINER/wiki/CENÁRIO-DE-NEGÓCIO)
 * [Especificação do Cenário](https://github.com/EliederSousa/404TRAINER/wiki/ESPECIFICA%C3%87%C3%83O-DE-CEN%C3%81RIO)

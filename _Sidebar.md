@@ -11,7 +11,7 @@
 * [Monetização do Negócio](https://github.com/EliederSousa/404TRAINER/wiki/MONETIZAÇÃO-DO-NEGÓCIO)
 * [Caso de Uso](https://github.com/EliederSousa/404TRAINER/wiki/CASO-DE-USO)
 
-### Especificações de Casos de Uso
+### **ESPECIFICAÇÃO DE CASOS DE USO**
 * [Especificação UC001 Recomendação de Personal](https://github.com/EliederSousa/404TRAINER/wiki/ESPECIFICA%C3%87%C3%83O-DE-CASOS-DE-USO)
 * [Especificação UC002 Solicitação de um Personal Trainer]()
 * [Especificação UC003 Cadastro do Personal Trainer]()

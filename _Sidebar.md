@@ -10,3 +10,4 @@
 * [Especificação do Cenário](https://github.com/EliederSousa/404TRAINER/wiki/ESPECIFICA%C3%87%C3%83O-DE-CEN%C3%81RIO)
 * [Monetização do Negócio](https://github.com/EliederSousa/404TRAINER/wiki/MONETIZAÇÃO-DO-NEGÓCIO)
 * [Caso de Uso](https://github.com/EliederSousa/404TRAINER/wiki/CASO-DE-USO)
+* [Especificação de Casos de Uso](https://github.com/EliederSousa/404TRAINER/wiki/CASO-DE-USO)

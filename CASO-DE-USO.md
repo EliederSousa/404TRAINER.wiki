@@ -50,6 +50,7 @@
 |Nome do Personal | Varchar |Obtém o nome do personal para associar ao código.|
 | Número do CREF | Int |Número do Documento de certificação do personal (CREF)|
 |Documento CREF| Varchar |Documento para a comprovação do número do CREF fornecido pelo Personal (Varchar pois será um link que encaminhará ao documento).|
+<Br />
 
 ### GERENCIA PAGAMENTO
 |Dado | Tipo de Dado | Descrição |

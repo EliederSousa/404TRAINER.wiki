@@ -6,6 +6,7 @@
 <Br />
 <Br />
 <Br />
+***
 
 ## DICIONÁRIO DE DADOS
 ### CLIENTE
@@ -16,6 +17,7 @@
 |CPF | Int|CPF para comprovar a autenticidade a existência do cliente. |
 |Foto| BLOB | Foto para ter a identificação visual do cliente.|
 <Br />
+***
 
 ### PERSONAL TRAINER
 |Dado | Tipo de Dado | Descrição |
@@ -26,6 +28,7 @@
 |CPF |Int |Documento para reforçar a validação do Personal no sistema.|
 |Foto| BLOB | Foto para cadastrar a imagem visual do Personal no sistema.|
 <Br />
+***
 
 ### SOLICITA PERSONAL
 |Dado | Tipo de Dado | Descrição |
@@ -35,6 +38,7 @@
 |Código de identificação do Personal Trainer | Int | Código que irá identificar o Personal Trainer solicitado. |
 |Nome do Personal | Varchar |Nome do personal atribuído a esse código de identificação.|
 <Br />
+***
 
 ### MANDA MENSAGEM
 |Dado | Tipo de Dado | Descrição |
@@ -45,6 +49,7 @@
 |Nome do Personal | Varchar |Obtém o nome do personal para poder confirmar com o código.|
 |CREF | Int |Número do documento de certificação do personal estará a mostra para o cliente de forma que haja uma maior segurança e confiança na marcação do treino.|
 <Br />
+***
 
 ### CADASTRA PERSONAL
 |Dado | Tipo de Dado | Descrição |
@@ -54,6 +59,7 @@
 | Número do CREF | Int |Número do Documento de certificação do personal (CREF)|
 |Documento CREF| Varchar |Documento para a comprovação do número do CREF fornecido pelo Personal (Varchar pois será um link que encaminhará ao documento).|
 <Br />
+***
 
 ### GERENCIA PAGAMENTO
 |Dado | Tipo de Dado | Descrição |
@@ -64,6 +70,7 @@
 |Nome do Personal| Varchar |Nome do personal atribuido a esse código de identificação dado.|
 |Valor combinado| Float |Valor do treino que foi estabelecido pelo personal trainer.|
 <Br />
+***
 
 ### RECOMENDA PERSONAL
 |Dado | Tipo de Dado | Descrição |
@@ -73,5 +80,5 @@
 |Código de identificação do Personal | Int |Obtém o Código do Personal que vai obter o pagamento.|
 |Nome do Personal| Varchar |Nome do personal atribuido a esse código de identificação dado.|
 |Número do CREF do Personal| Int |Número do Documento de certificação do personal (CREF) de forma que o cliente tenha confiança na recomendação.|
-
+***
 

@@ -28,16 +28,16 @@
 ### SOLICITA PERSONAL
 |Dado | Tipo de Dado | Descrição |
 | --- | --- | --- |
-|Código de identificação do cliente | Int | Código que irá identificar o cliente. |
-|Nome do cliente | Varchar | Nome do cliente atribuído a esse código de identificação.|
-|Código de identificação do Personal Trainer | Int | Código que irá identificar o Personal Trainer. |
+|Código de identificação do cliente | Int | Código que irá identificar o cliente que está fazendo a solicitação. |
+|Nome do cliente | Varchar | Nome do cliente atribuído a esse código de identificação para a confirmação.|
+|Código de identificação do Personal Trainer | Int | Código que irá identificar o Personal Trainer solicitado. |
 |Nome do Personal | Varchar |Nome do personal atribuído a esse código de identificação.|
 <Br />
 
 ### MANDA MENSAGEM
 |Dado | Tipo de Dado | Descrição |
 | --- | --- | --- |
-|Código de identificação do cliente | Int | Obtém o Código do cliente.  |
+|Código de identificação do cliente | Int | Obtém o Código do cliente que enviará a mensagem.  |
 |Nome do cliente | Varchar | Obtém o nome do cliente para poder validar com o código.|
 |Código de identificação do Personal Trainer | Int | Obtém o Código do Personal que o cliente quer enviar a mensagem.  |
 |Nome do Personal | Varchar |Obtém o nome do personal para poder confirmar com o código.|

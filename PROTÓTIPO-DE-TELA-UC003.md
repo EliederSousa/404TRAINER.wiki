@@ -26,6 +26,6 @@ Até o momento, o registro ainda é básico, porém nos dois próximos protótip
 ***
 ### CADASTRO DO PERSONAL TRAINER
 Após o envio do CREF para o sistema da 404, é realizado uma análise do documento enviado. O sistema irá avaliar se o CREF é válido e se o profissional está qualificado para exercer em tal área. Dessa forma, garantimos segurança, profissionalismo e qualidade do aplicativo.
-
+***
 
 

@@ -18,5 +18,7 @@
 * [Especificação UC004 Gerenciamento de Pagamento](https://github.com/EliederSousa/404TRAINER/wiki/Especifica%C3%A7%C3%A3o-UC004-Gerenciamento-de-Pagamento)
 
 ### **PROTÓTIPOS DE TELA**
-* [Cadastro e Recomendação](https://github.com/EliederSousa/404TRAINER/wiki/CADASTRO-E-RECOMENDAÇÃO)
-* [Pagamento e Avaliação](https://github.com/EliederSousa/404TRAINER/wiki/PAGAMENTO-E-AVALIAÇÃO)
+* [Protótipo de Tela UC001](https://github.com/EliederSousa/404TRAINER/wiki/PROTÓTIPO-DE-TELA-UC001)
+* [Protótipo de Tela UC002](https://github.com/EliederSousa/404TRAINER/wiki/PROTÓTIPO-DE-TELA-UC002)
+* [Protótipo de Tela UC003](https://github.com/EliederSousa/404TRAINER/wiki/PROTÓTIPO-DE-TELA-UC003)
+* [Protótipo de Tela UC004](https://github.com/EliederSousa/404TRAINER/wiki/PROTÓTIPO-DE-TELA-UC004)

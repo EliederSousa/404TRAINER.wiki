@@ -9,34 +9,36 @@ Por fim, vale a pena ressaltar que, a questão da localidade para o serviço con
 ***
 
 ## ATIVIDADES DE NEGÓCIO
-Os clientes podem ter diversas atividades, como se cadastrar na aplicação colocando suas preferências, visualizar os perfis dos personais disponíveis, e, por fim, agendar o seu treino com eles, combinar a local/academia escolhida, e realizar o pagamento. 
+Os clientes podem ter diversas atividades, como se cadastrar na aplicação, aceitar a opção de receber recomendações de personal trainers, visualizar os perfis dos personal trainers recomendados,solicitar personal trainers, realizar o pagamento, enviar e receber mensagens do personal e por fim, envia uma avaliação do profissional.
 
-Os personais, por sua vez, também podem se cadastrar, colocando suas formações e áreas específicas de trabalho direcionadas a tal tipo de resultado, porém, esse processo será mais rígido, terá que passar por avaliações para comprovar a veracidade dos dados apresentados, assim, garantindo segurança e integridade ao cliente. Essa avaliação será feita pela 404 TRAINER, verificando o CREF(registro para poder atuar como educador físico) cadastrado no CONFEF(Conselho Federal de Intervenção do Profissional de Educação Física). Após verificado, eles podem aceitar as propostas de agendamento, combinar o local/academia e receber o seu pagamento. 
+Os personal trainers, por sua vez, também podem se cadastrar porém, terão que realizar o envio do CREF(registro para poder atuar como educador físico), que passará por verificações, comprovando a integridade do documento, cadastrado no CONFEF(Conselho Federal de Intervenção do Profissional de Educação Física). Após verificado, eles podem aceitar ou não as solicitações, enviar e receber mensagens do cliente, receber o seu pagamento e receber sua avaliação dada pelo cliente.
 
-Ainda sobre a questão das diversas informações fornecidas pelos personais trainers, vale a pena ressaltar que essas também são muito importantes para poder fazer uma associação aos clientes, tal como uma espécie de recomendação, de acordo com as preferências que são fornecidas pelos clientes.
+E por fim, temos a 404 TRAINER que recebe a documentação enviada pelo personal(CREF), valida a integridade do documento, recomenda personal, gerencia pegamento
 
 Resumindo em tópicos, temos:
 > ### CLIENTE
-* Faz o cadastro, informando dados pessoais e suas preferências.
-* Tem acesso aos personais cadastrados na aplicação.
-* Solicita agendamento com um personal escolhido.
-* Realiza pagamento para o profissional através da empresa, confirmando o fim do treino e o fechamento da solicitação.
-* Avalia o profissional após o treino (essa avaliação influencia no cadastro do personal na empresa).
-* Reagenda consultas.
+* CADASTRAR NA APLICAÇÃO 
+* ACEITAR VISUALIZAR RECOMENDAÇÕES -> VISUALIZAR RECOMENDAÇÕES
+* VISUALIZAR PERFIS
+* SOLICITAR PERSONAL TRAINERS
+* REALIZAR PAGAMENTO
+* ENVIAR MENSAGENS
+* RECEBER MENSAGENS
+* AVALIA PERSONAL
 
 > ### PERSONAL TRAINER
-* Faz o cadastro, informando dados pessoais e suas formações/experiências acadêmicas e profissionais.
-* Visualiza propostas de agendamento de treinos.
-* Aceita ou recusa o agendamento de propostas.
-* Avalia o cliente após o treino (essa avaliação também influencia no cadastro do cliente na empresa).
-* Recebe o pagamento após confirmação de conclusão.
+* CADASTRAR NA APLICAÇÃO -> ENVIA DOCUMENTAÇÃO PARA VALIDAÇÃO
+* RECEBER SOLICITAÇÕES
+* ACEITAR SOLICITAÇÕES
+* ENVIAR MENSAGENS
+* RECEBER MENSAGENS
+* RECEBER PAGAMENTO
+* RECEBER AVALIAÇÃO
 
 > ### 404 TRAINER
-* Realiza o cadastro de clientes e personal trainers.
-* Avalia os documentos fornecidos pelo personal trainer, comprovando sua integridade.
-* Faz a avaliação das preferências dos clientes e formações dos personais, de forma a cruzar as informações relacionadas.
-* Recomenda os perfis dos personais aos clientes com base nas informações previamente relacionadas.
-* Notifica os clientes e personais dos treinos agendados.
-* Gerencia o pagamento.
+* RECEBER DOCUMENTAÇÃO DO PERSONAL
+* VALIDAR DOCUMENTAÇÃO DO PERSONAL
+* RECOMENDAR PERSONAL
+* GERENCIAR PAGAMENTO
 ***
 

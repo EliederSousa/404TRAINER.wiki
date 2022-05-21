@@ -18,7 +18,7 @@
 * [Especificação | UC004 - Gerenciamento de Pagamento](https://github.com/EliederSousa/404TRAINER/wiki/Especifica%C3%A7%C3%A3o-UC004-Gerenciamento-de-Pagamento)
 
 ### **DIAGRAMA DE CLASSES DE DOMÍNIO**
-* [Diagrama de Classe]()
+* [Diagrama de Classe](https://github.com/EliederSousa/404TRAINER/wiki/DIAGRAMA-DE-CLASSES)
 
 ### **PROTÓTIPOS DE TELA**
 * [Protótipo de Tela | Inicialização e Home](https://github.com/EliederSousa/404TRAINER/wiki/PROTÓTIPO-DE-TELA-UC000)

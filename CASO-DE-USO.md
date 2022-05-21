@@ -2,7 +2,8 @@
 ![loguinho2](https://user-images.githubusercontent.com/62557235/156682805-769bc45e-1dd8-4d04-9c26-c029267a78ed.png)
 
 ## DIAGRAMA DE CASOS DE USO
-![ankmskljças](https://user-images.githubusercontent.com/62557235/159976608-40c82a4a-84c0-42d5-9d61-68a95de3402e.png)
+![DIAGRAMA 21 PRINTADO](https://user-images.githubusercontent.com/73514316/169670171-c88e26a6-8754-464a-a454-9af3d588a727.jpg)
+
 ***
 
 ## DICIONÁRIO DE DADOS

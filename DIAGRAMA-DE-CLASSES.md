@@ -5,10 +5,10 @@
 
 
 ### CLASSE _PESSOA_
-A Classe _Pessoa_ será a nossa classe-mãe abstrata que terá atributos que serão herdados pelas classes filhas Cliente, Gerente e Personal Trainer.
+A Classe _Pessoa_ será a nossa SuperClasse abstrata que terá atributos que serão herdados pelas classes filhas Cliente, Gerente e Personal Trainer.
 |Atributos| Descrição |
 | --- | --- |
-| Código de identificação do cliente | Código que irá identificar o cliente. |
+| Nome | Código que irá identificar o cliente. |
 | Nome do cliente | Nome do cliente atribuído a esse código de identificação.|
 |CPF | CPF para comprovar a autenticidade a existência do cliente. |
 |Foto| Foto para ter a identificação visual do cliente.|

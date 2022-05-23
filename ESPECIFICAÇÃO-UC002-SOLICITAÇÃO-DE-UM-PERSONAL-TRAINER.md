@@ -8,7 +8,7 @@
 ## CASO DE USO UC002 SOLICITAÇÃO DE UM PERSONAL TRAINER
 |     | Solicitação de Personal |
 | --- | --- |
-| Atores | Principal: Cliente <br />Secundário: 404 Trainer<br />Secundário: Personal Trainer |
+| Atores | Principal: Cliente <br /> Secundário: Personal Trainer <br /> |
 | Sumário | Permitir que o cliente solicite um personal trainer ao sistema<br /> e ambas as partes aceitem a relação |
 | Complexidade | Alta |
 | Pré-Condições | Cliente deve estar logado em sua conta |

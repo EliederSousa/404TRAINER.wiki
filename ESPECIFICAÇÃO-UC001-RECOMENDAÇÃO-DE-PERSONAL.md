@@ -23,13 +23,18 @@
 
 | Ações do Ator| Ações do Sistema |
 | --- | --- |
-| 1. Navega | 2. Cliente é notificado da recomendação;<br />3. Cliente visualiza a recomendação;<br /> |
-| 4. Sistema é notificado da aceitação | |
+| 1. Interage com as recomendações listadas <br />2. Escolhe um Personal que foi recomendado <br /> |   3. Sistema encaminha o cliente para a solicitação|
 ***
 
 
-### FLUXO ALTERNATIVO
-| Ações do Sistema | Ações do Ator |
+### FLUXO ALTERNATIVO - Passo 1 - Usuário apenas favorita o Personal
+| Ações do Ator | Ações do Sistema |
 | --- | --- |
-| 5. Sistema é notificado | |
+| 2. Favorita o Personal Trainer que teve interesse | 3. Sistema armazena o Personal favoritado |
+***
+
+### FLUXO ALTERNATIVO - Passo 1 - Usuário pula recomendação
+| Ações do Ator | Ações do Sistema |
+| --- | --- |
+| 2. Pula o Personal Recomendado | 3. Sistema continua no passo 1 |
 ***

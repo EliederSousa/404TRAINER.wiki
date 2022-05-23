@@ -9,9 +9,9 @@
 |     | Solicitação de Personal |
 | --- | --- |
 | Atores | Principal: Cliente |
-| Sumário | Permitir que o cliente solicite um personal trainer ao sistema <br /> e ambas as partes aceitem a relação |
-| Complexidade | Alta |
-| Pré-Condições | Cliente deve ter escolhido um Personal Trainer |
+| Sumário | Permitir que o cliente faça uma solicitação de um personal trainer no sistema |
+| Complexidade | Média |
+| Pré-Condições | Cliente deve ter escolhido um Personal Trainer seja por recomendação ou busca |
 | Pós-Condições | Personal recebe a solicitação |
 | Pontos de Inclusão | Não há |
 | Pontos de Extensão | Não há |

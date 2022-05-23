@@ -8,11 +8,11 @@
 ## CASO DE USO UC002 SOLICITAÇÃO DE UM PERSONAL TRAINER
 |     | Solicitação de Personal |
 | --- | --- |
-| Atores | Principal: Cliente <br /> Secundário: Personal Trainer <br /> |
-| Sumário | Permitir que o cliente solicite um personal trainer ao sistema<br /> e ambas as partes aceitem a relação |
+| Atores | Principal: Cliente |
+| Sumário | Permitir que o cliente solicite um personal trainer ao sistema <br /> e ambas as partes aceitem a relação |
 | Complexidade | Alta |
-| Pré-Condições | Cliente deve estar logado em sua conta |
-| Pós-Condições | Parte para o pagamento |
+| Pré-Condições | Cliente deve ter escolhido um Personal Trainer |
+| Pós-Condições | Personal recebe a solicitação |
 | Pontos de Inclusão | Não há |
 | Pontos de Extensão | Não há |
 ***
@@ -22,19 +22,7 @@
 
 | Ações do Ator | Ações do Sistema |
 | --- | --- |
-| 1. Cliente solicita um personal trainer | 2. Sistema é notificado da solicitação<br />3. Sistema avalia o perfil do cliente<br />4. Sistema busca pela recomendação de um personal trainer<br />5. Sistema mostra os personal trainers encontrados |
-| 6. Cliente é notificado com a lista de personal trainers<br />7. Cliente aceita a opção do personal trainer<br />8. Cliente aguarda a confirmação do personal trainer<br />9. Personal trainer é notificado<br />10. Personal trainer aceita o cliente e inicia o relacionamento | |
-***
+| 1. Cliente clica em contratar o Personal escolhido  | 2. Sistema envia o cliente à tela de escolha de local |
+| 3. Cliente escolhe um local | 4. Sistema armazena o local escolhido <br> 5. Sistema envia solicitação para o Personal escolhido pelo cliente | 
 
-## FLUXO ALTERNATIVO 1 - CLIENTE NÃO ACEITA RECOMENDAÇÃO
-| Ações do Ator | Ações do Sistema |
-| --- | --- |
-| 7. Cliente não aceita a recomendação | 8. Sistema busca pela recomendação de um personal trainer |
-***
-
-## FLUXO ALTERNATIVO 2 - PERSONAL TRAINER NÃO ACEITA CLIENTE
-| Ações do Ator | Ações do Sistema |
-| --- | --- |
-| 10. Personal trainer não aceita o cliente | 11. Sistema busca pela recomendação de um personal trainer |
-***
  

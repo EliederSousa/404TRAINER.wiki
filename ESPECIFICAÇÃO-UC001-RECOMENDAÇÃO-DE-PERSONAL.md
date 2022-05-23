@@ -24,7 +24,7 @@
 
 ### FLUXO PRINCIPAL
 
-| Ações do Sistema | Ações do Ator |
+| Ações do Ator| Ações do Sistema |
 | --- | --- |
 | 1. Sistema recomenda personal trainer de acordo com o perfil; | 2. Cliente é notificado da recomendação;<br />3. Cliente visualiza a recomendação;<br /> |
 | 4. Sistema é notificado da aceitação | |

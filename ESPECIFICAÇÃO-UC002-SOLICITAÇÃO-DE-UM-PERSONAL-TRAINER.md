@@ -3,7 +3,6 @@
 
 ## AUTOR: JOSÉ EDUARDO BERNARDINO JORGE
 
-![image](https://user-images.githubusercontent.com/16262291/159995551-1d733357-d94d-4be2-b350-1009095f9d26.png)
 ***
 
 ## CASO DE USO UC002 SOLICITAÇÃO DE UM PERSONAL TRAINER

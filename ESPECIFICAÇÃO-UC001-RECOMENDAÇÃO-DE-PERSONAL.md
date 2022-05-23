@@ -3,18 +3,15 @@
 
 ## AUTOR: MATHEUS HENRIQUE DA SILVA APOSTULO
 
-![image](https://user-images.githubusercontent.com/16262291/159993957-f9577abe-f3bb-4146-98d2-0ec2b934fde5.png)
-***
-
-## CASOS DE USO DE RECOMENDAÇÃO DE PERSONAL
+## CASOS DE USO DE VISUALIZAR RECOMENDAÇÃO
 
 |     | Recomendação de Personal |
 | --- | --- |
-| Atores | Principal: 404 Trainer <br />Secundário: Cliente |
-| Sumário | Permitir que o cliente seja recomendado com uma lista de personal trainers<br />com base em suas preferências |
+| Atores | Principal: Cliente |
+| Sumário | Permitir que o cliente seja recomendado com uma lista de personal trainers <br />com base em suas preferências |
 | Complexidade | Fácil |
-| Pré-Condições | Cliente deve estar logado em sua conta |
-| Pós-Condições | Parte para solicitação do personal |
+| Pré-Condições | Cliente deve ter aceitado os Termos de uso do sistema  |
+| Pós-Condições | Solicita o personal recomendado |
 | Pontos de Inclusão | Não há |
 | Pontos de Extensão | Não há |
 
@@ -26,7 +23,7 @@
 
 | Ações do Ator| Ações do Sistema |
 | --- | --- |
-| 1. Sistema recomenda personal trainer de acordo com o perfil; | 2. Cliente é notificado da recomendação;<br />3. Cliente visualiza a recomendação;<br /> |
+| 1. Navega | 2. Cliente é notificado da recomendação;<br />3. Cliente visualiza a recomendação;<br /> |
 | 4. Sistema é notificado da aceitação | |
 ***
 

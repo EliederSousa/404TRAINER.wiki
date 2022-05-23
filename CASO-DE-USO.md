@@ -35,11 +35,11 @@
 |Nome do Personal | Varchar |Nome do personal atribuído a esse código de identificação.|
 ***
 
-### MANDA MENSAGEM
+### TROCAR MENSAGEM
 |Dado | Tipo de Dado | Descrição |
 | --- | --- | --- |
 |Código de identificação do cliente | Int | Obtém o Código do cliente que enviará a mensagem.  |
-|Nome do cliente | Varchar | Obtém o nome do cliente para poder validar com o código.|
+|Nome do usuário| Varchar | Obtém o nome do cliente para poder validar com o código.|
 |Código de identificação do Personal Trainer | Int | Obtém o Código do Personal que o cliente quer enviar a mensagem.  |
 |Nome do Personal | Varchar |Obtém o nome do personal para poder confirmar com o código.|
 |CREF | Int |Número do documento de certificação do personal estará a mostra para o cliente de forma que haja uma maior segurança e confiança na marcação do treino.|

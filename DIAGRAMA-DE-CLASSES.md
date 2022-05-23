@@ -20,11 +20,11 @@ A Classe _Pessoa_ será a nossa SuperClasse que terá atributos que serão herda
 A Classe Endereço contém atributos relacionados à localização do Cliente e Personal.
 |Atributos| Descrição |
 | --- | --- |
-| CEP | Nome completo da pessoa  |
-| Cidade | Usuário que a pessoa usará no sistema |
-| Estado | Telefone de contato da pessoa |
-| Rua | Telefone de contato da pessoa |
-| País | Senha usada para a autenticação da pessoa no sistema |
+| Rua | Nome da rua do usuário |
+| CEP | CEP do usuário |
+| Cidade | Cidade que o usuário mora |
+| Estado | Estado que o usuário mora |
+| País | País que o usuário mora |
 ***
 
 ### CLASSE CLIENTE

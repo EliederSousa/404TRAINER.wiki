@@ -13,7 +13,7 @@
 | Complexidade | Média |
 | Pré-Condições | Formulário de solicitação de cadastro do personal exibido |
 | Pós-Condições | Informações do personal são armazenadas, estado da aprovação de solicitação <br> registrado e os dados são enviados para a aprovação do gerente|
-| Pontos de Inclusão | Avaliação da documentação junto com a CONFEF |
+| Pontos de Inclusão | Não há |
 | Pontos de Extensão | Não há |
 ***
 

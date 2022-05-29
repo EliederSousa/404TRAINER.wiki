@@ -3,20 +3,16 @@
 
 ## AUTOR: JOSÉ EDUARDO BERNARDINO JORGE
 
-## SOLICITAÇÃO DE PERSONAL TRAINER
-![Pagina Inicial - Recomendação_Easy-Resize com](https://user-images.githubusercontent.com/62557235/161386294-66fa38b6-fe11-4c2b-935f-8a37b8774949.jpg)
+## VISUALIZAÇÃO DE PERSONAL TRAINER ESCOLHIDO
+![Contratando - Cliente - Avaliação do Personal – 1 (1)](https://user-images.githubusercontent.com/62557235/170883350-b3cc2596-2382-40b1-8f55-5e0491ba76da.png)
 ***
-### SOLICITAÇÃO DE PERSONAL TRAINER
-O protótipo de tela de solicitação de Personal Trainer está inserido na mesma tela que a recomendação, pois a parte de solicitação está ligada ao contrato. Dessa forma tudo se inicia nesta tela com o botão CONTRATAR.
-***
-
-## SOLICITAÇÃO ENVIADA AO PERSONAL
-![Contratando - Personal - Recebendo a Proposta_Easy-Resize com](https://user-images.githubusercontent.com/62557235/161386379-1e5082b1-38b0-479d-8855-43387562fe89.jpg)
-***
-### SOLICITAÇÃO ENVIADA AO PERSONAL
-Assim que você o usuário clicar no botão CONTRATAR, uma solicitação é enviada para o Personal Trainer escolhido, em que ele pode aceitar ou negar a proposta realizada. Dessa forma, se ele aceitar, a conexão entre os dois é criada, como pode ver no protótipo seguinte:
-***
-### CONEXÃO FEITA ENTRE PERSONAL E USUÁRIO
-![Contratando - Cliente - Chat_Easy-Resize com](https://user-images.githubusercontent.com/62557235/161386464-6bf20886-15b5-4a8d-8d31-0af2423f8188.jpg)
+### VISUALIZAÇÃO DE PERSONAL TRAINER ESCOLHIDO
+Após o Cliente selecionar o Personal nos passos anteriores, ele é redirecionado a esta tela, que é o nosso protótipo de Solicitação de Personal, em que ele visualiza o valor do Personal Trainer escolhido, podendo clicar em 'PRÓXIMO'.
 ***
 
+## ESCOLHENDO O LOCAL 
+![Contratando - Cliente - Escolhendo a Academia – 1](https://user-images.githubusercontent.com/62557235/170883416-f330a33b-8753-4bb3-bf0a-fefe91157191.png)
+***
+### ESCOLHENDO O LOCAL 
+Assim que você o usuário clicar no botão 'PRÓXIMO', ele é redirecionado a tela da escolha do local que será feito o treino desta solicitação. Após a escolha, ele poderá clicar em 'PRÓXIMO' para ser redirecionado a próxima tela, porém continua em outro caso de uso, o [PAGAMENTO POR PARTE DO CLIENTE](https://github.com/EliederSousa/404TRAINER/wiki/ESPECIFICAÇÃO-UC004-PAGAMENTO-POR-PARTE-DO-CLIENTE).
+***

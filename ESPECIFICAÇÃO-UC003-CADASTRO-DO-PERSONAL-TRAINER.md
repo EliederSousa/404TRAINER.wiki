@@ -40,10 +40,10 @@
 |  | 5. Sistema informa ao personal que existem dados inconsistentes <br> 6. Sistema continua no passo 4 |
 ***
 
-## FLUXO ALTERNATIVO - PASSO 9 - DADOS INVÁLIDOS OU NÃO INFORMADOS DO CREF
+## FLUXO ALTERNATIVO - PASSO 10 - DADOS INVÁLIDOS OU NÃO INFORMADOS DO CREF
 | Ações do Ator | Ações do Sistema |
 | --- | --- |
-|  | 9. Sistema informa ao personal que existem dados inconsistentes <br> 10. Sistema continua no passo 8 |
+|  | 10. Sistema informa ao personal que existem dados inconsistentes <br> 11. Sistema continua no passo 9 |
 ***
 
  

@@ -24,7 +24,8 @@
 | --- | --- |
 | 1. O cliente visualiza o valor total da solicitação e clica em 'PRÓXIMO' para as próximas informações de pagamento necessárias <br /> | 2. Sistema exibe outra tela referente ao pagamento | 
 | 3. O cliente seleciona a forma de pagamento do cartão(crédito ou débito) | 4. Sistema armazena a forma de pagamento escolhida
-| 5. O cliente insere as informações referentes ao seu cartão, aceita os termos de uso e clica em 'FINALIZAR' | 6. Sistema valida as informações do cartão <br> 7. Armazena as informações referentes ao pagamento
+| 5. O cliente insere as informações referentes ao seu cartão, aceita os termos de uso e clica em 'FINALIZAR' | 6. Sistema valida as informações do cartão <br> 7. Armazena as informações referentes ao pagamento <br> 8. Envia o cliente para a tela de AGUARDANDO RESPOSTA DA SOLICITAÇÃO. |
+| 9. O cliente visualiza o aviso de aguardando resposta da solicitação feita.
 ***
 
 ## FLUXO ALTERNATIVO - PASSO 6 - INFORMAÇÕES DO CARTÃO INVÁLIDAS

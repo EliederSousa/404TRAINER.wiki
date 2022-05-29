@@ -11,7 +11,8 @@ Após o Cliente selecionar o Personal nos passos anteriores, ele é redirecionad
 ***
 
 ## ESCOLHENDO O LOCAL 
-![Contratando - Cliente - Escolhendo a Academia – 1](https://user-images.githubusercontent.com/62557235/170883416-f330a33b-8753-4bb3-bf0a-fefe91157191.png)
+![Contratando - Cliente - Escolhendo a Academia – 1 (1)](https://user-images.githubusercontent.com/62557235/170884120-f9b597f8-e5ba-4281-85c3-d385b2d69e26.png)
+
 ***
 ### ESCOLHENDO O LOCAL 
 Assim que você o usuário clicar no botão 'PRÓXIMO', ele é redirecionado a tela da escolha do local que será feito o treino desta solicitação. Após a escolha, ele poderá clicar em 'PRÓXIMO' para ser redirecionado a próxima tela, porém continua em outro caso de uso, o [PAGAMENTO POR PARTE DO CLIENTE](https://github.com/EliederSousa/404TRAINER/wiki/ESPECIFICAÇÃO-UC004-PAGAMENTO-POR-PARTE-DO-CLIENTE).

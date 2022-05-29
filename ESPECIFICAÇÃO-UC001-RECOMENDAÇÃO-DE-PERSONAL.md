@@ -32,11 +32,11 @@
 ### FLUXO ALTERNATIVO - Passo 1 - Usuário apenas favorita o Personal
 | Ações do Ator | Ações do Sistema |
 | --- | --- |
-| 2. Favorita o Personal Trainer que teve interesse | 3. Sistema armazena o Personal favoritado |
+| 2. Cliente favorita o Personal Trainer que teve interesse | 3. Sistema armazena o Personal favoritado |
 ***
 
 ### FLUXO ALTERNATIVO - Passo 1 - Usuário pula recomendação
 | Ações do Ator | Ações do Sistema |
 | --- | --- |
-| 2. Pula o Personal Recomendado | 3. Sistema continua no passo 1 |
+| 2. Cliente pula o Personal Recomendado | 3. Sistema continua no passo 1 |
 ***

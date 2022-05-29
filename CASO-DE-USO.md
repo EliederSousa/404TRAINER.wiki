@@ -2,7 +2,7 @@
 ![loguinho2](https://user-images.githubusercontent.com/62557235/156682805-769bc45e-1dd8-4d04-9c26-c029267a78ed.png)
 
 ## DIAGRAMA DE CASOS DE USO
-![casodeuso2](https://user-images.githubusercontent.com/62557235/170845165-00b0a5a9-5a63-4baa-a232-416eae4db123.png)
+![image](https://user-images.githubusercontent.com/73514316/170850577-bf6649a9-c311-462e-8c56-452e2c9da29e.png)
 
 
 ***

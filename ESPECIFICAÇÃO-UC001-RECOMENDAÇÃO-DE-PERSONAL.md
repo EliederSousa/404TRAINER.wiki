@@ -10,7 +10,7 @@
 | Atores | Principal: Cliente |
 | Sumário | Permitir que o cliente seja recomendado com uma lista de personal trainers <br />com base em suas preferências |
 | Complexidade | Fácil |
-| Pré-Condições | Cliente deve ter aceitado os Termos de uso do sistema  |
+| Pré-Condições | Cliente deve estar logado em uma conta que tenha aceitado os Termos de uso do sistema  |
 | Pós-Condições | Solicita o personal recomendado |
 | Pontos de Inclusão | Não há |
 | Pontos de Extensão | Não há |
@@ -23,7 +23,9 @@
 
 | Ações do Ator| Ações do Sistema |
 | --- | --- |
-| 1. Interage com as recomendações listadas <br />2. Escolhe um Personal que foi recomendado <br /> |   3. Sistema encaminha o cliente para a solicitação|
+| 1. Cliente busca por recomendações de Personal Trainers | 2. Sistema mostra recomendação de Personal Trainer disponível
+| 3. Cliente interage com a recomendação listada <br /> | 4. Sistema mostra informações da recomendação interagida | 
+| 5. Cliente clica em 'CONTRATAR' o Personal que foi recomendado <br /> |  6. Sistema encaminha o cliente para a tela de solicitação |
 ***
 
 

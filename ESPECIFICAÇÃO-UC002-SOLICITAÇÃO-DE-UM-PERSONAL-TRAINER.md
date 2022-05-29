@@ -23,6 +23,6 @@
 | Ações do Ator | Ações do Sistema |
 | --- | --- |
 | 1. Visualiza valor do treino referente ao Personal escolhido e clica em 'PRÓXIMO' | 2. Sistema envia o Cliente à tela de escolha de local |
-| 3. Cliente escolhe um local e clica em 'PRÓXIMO' | 4. Sistema armazena o local escolhido <br> 5. Sistema envia solicitação para o Personal escolhido pelo cliente <br> 6. Sistema envia o Cliente para a tela de PAGAMENTO | 
+| 3. Cliente escolhe um local e clica em 'PRÓXIMO' | 4. Sistema armazena o local escolhido <br> 5. Sistema envia o Cliente para a tela de PAGAMENTO | 
 
  

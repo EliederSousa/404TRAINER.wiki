@@ -3,7 +3,7 @@
 
 ## AUTOR: VALDIR LOPES JUNIOR
 
-## GERENCIAMENTO DE PAGAMENTO
+## PAGAMENTO POR PARTE DO CLIENTE
 ![Pagina Inicial - Recomendação_Easy-Resize com](https://user-images.githubusercontent.com/62557235/161386909-d5161c31-b856-4124-b757-40d52ac007ed.jpg)
 ***
 ### INSERINDO LOCALIDADE DO CONTRATO

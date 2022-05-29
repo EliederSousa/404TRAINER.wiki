@@ -3,15 +3,14 @@
 
 ## AUTOR: VALDIR LOPES JUNIOR
 
-
 ## CASO DE USO UC004 GERENCIAMENTO DE PAGAMENTO
 
 |     | Gerenciamento de pagamento |
 | --- | --- |
 | Atores | Principal: Gerente |
-| Sumário | Permite gerenciar o pagamento que um cliente fez a um Personal |
-| Complexidade | Média |
-| Pré-Condições | Cliente deve estar logado <br />Um treino foi marcado |
+| Sumário | Permite gerenciar o pagamento que um cliente fez a um personal |
+| Complexidade | Alta |
+| Pré-Condições | O pagamento referente a um treino deve ter sido feito |
 | Pós-Condições | Notifica o cliente e o personal trainer de que o treino pode ser realizado |
 | Pontos de Inclusão | Não há |
 | Pontos de Extensão | Não há |

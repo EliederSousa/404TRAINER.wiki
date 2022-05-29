@@ -45,11 +45,25 @@ A Classe Gerente é classe filha de _Pessoa_, portanto, herda os seus atributos.
 | Admin | Atributo que dá para o Gerente a permissão para administrar o sistema |
 ***
 
-### CLASSE VALIDAÇÃO
-A Classe Validação serve para validar o cadastro do Personal Trainer no sistema.
+### CLASSE _SITUAÇÃO_
+A Classe Situação serve para validar o cadastro do Personal Trainer no sistema.
 |Atributos| Descrição |
 | --- | --- |
-| Confirmado | Atributo que identifica se o cadastro do Personal Trainer foi confirmado no sistema |
+***
+
+### CLASSE SUSPENSO
+A Classe Suspenso é classe filha de _Situação_, portanto, herda os seus atributos. Ela é referente à quando o Personal Trainer
+é SUSPENSO no processo de validação do CREF.
+***
+
+### CLASSE APROVADO
+A Classe Aprovado é classe filha de _Situação_, portanto, herda os seus atributos. Ela é referente à quando o Personal Trainer
+é APROVADO no processo de validação do CREF.
+***
+
+### CLASSE REPROVADO
+A Classe Reprovado é classe filha de _Situação_, portanto, herda os seus atributos. Ela é referente à quando o Personal Trainer
+é REPROVADO no processo de validação do CREF.
 ***
 
 ### CLASSE PAGAMENTO

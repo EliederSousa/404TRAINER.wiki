@@ -35,7 +35,7 @@
 |Dado | Tipo de Dado | Descrição |
 | --- | --- | --- |
 | Código de identificação do gerente | Int | Código que irá identificar o Gerente. Tem um código que <br> fornece uma permissão maior no sistema. |
-| Nome do Gernete | Varchar |Nome do personal atribuido a esse código de identificação.|
+| Nome do Gerente | Varchar |Nome do gerente atribuído a esse código de identificação.|
 | Usuário | Varchar | Nome de usuário do gerente no sistema. |
 | Senha | Varchar | Senha de autenticação do gerente no sistema. |
 |Foto| BLOB | Foto para cadastrar a imagem visual do Gerente no sistema.|
@@ -48,7 +48,7 @@
 |Nome do cliente | Varchar | Nome do cliente atribuído a esse código de identificação para a confirmação.|
 |Código de identificação do Personal Trainer | Int | Código que irá identificar o Personal Trainer solicitado. |
 |Nome do Personal | Varchar |Nome do personal atribuído a esse código de identificação.|
-|CREF | Varchar |Número do documento de certificação do personal estará a mostra para o cliente <br> de forma que haja uma maior segurança e confiança na marcação do treino.|
+|CREF | Varchar |Número do documento de certificação do personal estará a mostra para o cliente de forma que haja uma maior segurança e confiança na marcação do treino.|
 | Valor | Float | O valor que o personal cobra pelo treino será exibido na solicitação.|
 ***
 
@@ -57,7 +57,8 @@
 | --- | --- | --- |
 |Código de identificação do cliente | Int | Código que irá identificar o cliente que efetuará o pagamento. |
 | Nome do cliente | Varchar | Nome do cliente atribuído a esse código de identificação para a confirmação.|
-| Valor | Float | Valor referente ao pagamento que será feito pelo cliente.|
+| Valor Total | Float | Valor referente ao pagamento total que será feito pelo cliente.|
+| Forma de pagamento | Int | Se o cliente irá pagar com a forma 1 (crédito) ou forma 2 (débito) .|
 ***
 
 
@@ -83,29 +84,39 @@
 ### ACEITAR SOLICITAÇÃO - PERSONAL
 |Dado | Tipo de Dado | Descrição |
 | --- | --- | --- |
-|Código de identificação do Personal Trainer | Int | Personal que recebeu uma solicitação de treino de um cliente. |
-|Nome do Personal | Varchar |Obtém o nome do personal para associar ao código.|
-| Número do CREF | Int |Número do Documento de certificação do personal (CREF) para garantia de segurança associando <br> ao nome e ao código|
-|Documento CREF| Varchar |Documento para a comprovação do número do CREF fornecido pelo Personal (Varchar pois será um link que encaminhará ao documento).|
+| Nome do cliente | Varchar | Nome do cliente que fez a solicitação para o personal visualizar.|
+| Usuário do cliente | Varchar | Nome de usuário do cliente que fez a solicitação para o personal visualizar. |
+|Nome do Personal | Varchar |Obtém o nome do personal que recebeu uma solicitação de treino de um cliente.|
+| Número do CREF | Int |Número do Documento de certificação do personal (CREF) para garantia de segurança associando <br> ao nome. |
 ***
 
-### CADASTRA PERSONAL
+
+### VALIDAR PERSONAL
 |Dado | Tipo de Dado | Descrição |
 | --- | --- | --- |
-|Código de identificação do Personal Trainer | Int | Atribui um código de identificação ao Personal Trainer. |
-|Nome do Personal | Varchar |Obtém o nome do personal para associar ao código.|
-| Número do CREF | Int |Número do Documento de certificação do personal (CREF)|
+|Código de identificação do Personal Trainer | Int | Código atribuído ao personal no pré-cadastro. |
+| Nome do Personal | Varchar | Nome do personal para associar ao código.|
+| Número do CREF | Int | Número do Documento de certificação do personal (CREF) para validação. |
 |Documento CREF| Varchar |Documento para a comprovação do número do CREF fornecido pelo Personal (Varchar pois será um link que encaminhará ao documento).|
+| Código de identificação do gerente | Int | Código que irá identificar o Gerente que irá analisar a solicitação do personal. |
+| Nome do Gerente | Varchar | Nome do gerente atribuído a esse código de identificação.|
+| Usuário do Gerente | Varchar | Nome de usuário do gerente que analisará a solicitação do personal no sistema. |
+
 ***
 
-### GERENCIA PAGAMENTO
+### GERENCIAR PAGAMENTO
 |Dado | Tipo de Dado | Descrição |
 | --- | --- | --- |
+| Código de identificação do gerente | Int | Código que irá identificar o Gerente que irá gerenciar um pagamento. |
+| Nome do Gerente | Varchar | Nome do gerente atribuído a esse código de identificação.|
+| Usuário | Varchar | Nome de usuário do gerente que irá gerenciar um pagamento. |
 |Código de identificação do cliente | Int | Obtém o Código do cliente que fará pagamento.  |
 |Nome do cliente| Varchar |Obtém o nome do cliente para poder validar com o código dado.|
 |Código de identificação do Personal | Int |Obtém o Código do Personal que vai obter o pagamento.|
 |Nome do Personal| Varchar |Nome do personal atribuido a esse código de identificação dado.|
 |Valor combinado| Float |Valor do treino que foi estabelecido pelo personal trainer.|
+| Forma de pagamento | Int | Se o cliente irá pagar com a forma 1 (crédito) ou forma 2 (débito).|
+
 ***
 
 

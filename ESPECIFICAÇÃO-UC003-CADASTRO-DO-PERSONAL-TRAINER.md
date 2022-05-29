@@ -21,10 +21,10 @@
 
 | Ações do Ator | Ações do Sistema |
 | --- | --- |
-| 1. Personal insere seu usuário, senha, confirma a senha e clica em 'próximo' para as próximas informações de cadastro necessárias | 2. Sistema Busca por usuário nos cadastros anteriores 3. Sistema armazena usuário e senha e exibe outra tela ao personal com mais informações referente ao endereço |
-| 3. Personal insere as informações referente ao seu endereço  | 4. Sistema armazena e valida os dados <br> 5. Sistema exibe a informação de que os dados do CREF do personal será necessário para o cadastro |
-| 6. Personal visualiza o aviso do uso do CREF e sinaliza que ENTENDEU <br> para prosseguir e inserir seus dados em outra tela  | 7. Sistema exibe a tela para o personal inserir seus dados referentes ao CREF e aceitar os termos de uso do sistema |
-| 8. Personal insere seus dados do CREF e concorda com os termos de uso do sistema | 9. Sistema armazena os dados <br> 10. Sistema atualiza a situação do personal para "Aguardando Aprovação" <br> 11. Sistema informa ao personal que seus dados serão analisados e em breve ele terá uma resposta |
+| 1. Personal insere seu usuário, senha, confirma a senha e clica em 'próximo' para as próximas informações de cadastro necessárias | 2. Sistema Busca por usuário nos cadastros anteriores <br>3. Sistema armazena usuário e senha e exibe outra tela ao personal com mais informações referente ao endereço |
+| 4. Personal insere as informações referente ao seu endereço  | 5. Sistema armazena e valida os dados <br> 6. Sistema exibe a informação de que os dados do CREF do personal será necessário para o cadastro |
+| 7. Personal visualiza o aviso do uso do CREF e sinaliza que ENTENDEU <br> para prosseguir e inserir seus dados em outra tela  | 8. Sistema exibe a tela para o personal inserir seus dados referentes ao CREF e aceitar os termos de uso do sistema |
+| 9. Personal insere seus dados do CREF e concorda com os termos de uso do sistema | 10. Sistema armazena os dados <br> 11. Sistema atualiza a situação do personal para "Aguardando Aprovação" <br> 12. Sistema informa ao personal que seus dados serão analisados e em breve ele terá uma resposta |
 ***
 
 

@@ -21,7 +21,7 @@
 * [Diagrama de Classes](https://github.com/EliederSousa/404TRAINER/wiki/DIAGRAMA-DE-CLASSES)
 
 ### **PROTÓTIPOS DE TELA**
-* [Protótipo de Tela | UC001 - Recomendação de Personal Trainer](https://github.com/EliederSousa/404TRAINER/wiki/PROTÓTIPO-DE-TELA-UC003)
+* [Protótipo de Tela | UC001 - Recomendação de Personal Trainer](https://github.com/EliederSousa/404TRAINER/wiki/PROTÓTIPO-DE-TELA-UC001)
 * [Protótipo de Tela | UC002 - Solicitação de Personal Trainer](https://github.com/EliederSousa/404TRAINER/wiki/PROTÓTIPO-DE-TELA-UC004)
 * [Protótipo de Tela | UC003 - Cadastro do Personal Trainer](https://github.com/EliederSousa/404TRAINER/wiki/PROTÓTIPO-DE-TELA-UC002)
 * [Protótipo de Tela | UC004 - Pagamento por Parte do Cliente](https://github.com/EliederSousa/404TRAINER/wiki/PROTÓTIPO-DE-TELA-UC005)

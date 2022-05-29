@@ -28,11 +28,22 @@
 ***
 
 
-## FLUXO ALTERNATIVO - CLIENTE NÃO ACEITA RECOMENDAÇÃO
+## FLUXO ALTERNATIVO - PASSO 2 - USUÁRIO JÁ CADASTRADO NO SISTEMA
 | Ações do Ator | Ações do Sistema |
 | --- | --- |
-|  | 5. Sistema não aprova a documentação |
-| 6. Cliente é notificado da rejeição do cadastro | |
+|  | 2. Sistema informa ao personal que já existe esse usuário no <br> sistema e pede para inserir outro usuário <br> 3. Sistema continua no passo 1 |
+***
+
+## FLUXO ALTERNATIVO - PASSO 4 - DADOS INVÁLIDOS OU NÃO INFORMADOS
+| Ações do Ator | Ações do Sistema |
+| --- | --- |
+|  | 4. Sistema informa ao personal que existem dados inconsistentes <br> 5. Sistema continua no passo 3 |
+***
+
+## FLUXO ALTERNATIVO - PASSO 7 - DADOS INVÁLIDOS OU NÃO INFORMADOS DO CREF
+| Ações do Ator | Ações do Sistema |
+| --- | --- |
+|  | 7. Sistema informa ao personal que existem dados inconsistentes <br> 8. Sistema continua no passo 6 |
 ***
 
  

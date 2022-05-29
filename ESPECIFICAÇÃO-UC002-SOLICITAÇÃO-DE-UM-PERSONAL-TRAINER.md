@@ -12,7 +12,7 @@
 | Sumário | Permitir que o cliente faça uma solicitação de um personal trainer no sistema |
 | Complexidade | Média |
 | Pré-Condições | Cliente seleciona um Personal Trainer seja por recomendação ou busca |
-| Pós-Condições | Personal recebe a solicitação |
+| Pós-Condições | Cliente vai para o pagamento referente à solicitação |
 | Pontos de Inclusão | Não há |
 | Pontos de Extensão | Não há |
 ***

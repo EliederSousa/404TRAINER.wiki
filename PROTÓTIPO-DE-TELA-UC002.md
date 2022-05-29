@@ -15,5 +15,5 @@ Após o Cliente selecionar o Personal nos passos anteriores, ele é redirecionad
 
 ***
 ### ESCOLHENDO O LOCAL 
-Assim que você o usuário clicar no botão 'PRÓXIMO', ele é redirecionado a tela da escolha do local que será feito o treino desta solicitação. Após a escolha, ele poderá clicar em 'PRÓXIMO' para ser redirecionado a próxima tela, porém continua em outro caso de uso, o [PAGAMENTO POR PARTE DO CLIENTE](https://github.com/EliederSousa/404TRAINER/wiki/ESPECIFICAÇÃO-UC004-PAGAMENTO-POR-PARTE-DO-CLIENTE).
+Assim que você o usuário clicar no botão 'PRÓXIMO', ele é redirecionado a tela da escolha do local que será feito o treino desta solicitação. Após a escolha do local, em que ele também pode favoritar, ele poderá clicar em 'PRÓXIMO' para ser redirecionado a próxima tela, porém continua em outro caso de uso, o [PAGAMENTO POR PARTE DO CLIENTE](https://github.com/EliederSousa/404TRAINER/wiki/ESPECIFICAÇÃO-UC004-PAGAMENTO-POR-PARTE-DO-CLIENTE).
 ***

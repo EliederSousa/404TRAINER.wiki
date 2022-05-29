@@ -4,22 +4,22 @@
 ## AUTOR: VALDIR LOPES JUNIOR
 
 ## PAGAMENTO POR PARTE DO CLIENTE
-![Pagina Inicial - Recomendação_Easy-Resize com](https://user-images.githubusercontent.com/62557235/161386909-d5161c31-b856-4124-b757-40d52ac007ed.jpg)
+![Contratando - Cliente - Realizando o pagamento](https://user-images.githubusercontent.com/62557235/170886249-6ec94084-8f37-49f0-9e19-678975b9f0ad.png)
 ***
-### INSERINDO LOCALIDADE DO CONTRATO
-![Contratando - Cliente - Escolhendo a Academia_Easy-Resize com](https://user-images.githubusercontent.com/62557235/161386934-be065f75-1c12-420b-8b70-7593fe2044fe.jpg)
+### VISUALIZANDO TOTAL DA SOLICITAÇÃO
+Nesta tela o Cliente visualiza todos os custos da solicitação criada. Após visualizar, o Cliente pode clicar em 'AGENDAR' para ir para tela de pagamento.
 ***
-### GERENCIAMENTO DE PAGAMENTO
-Após o usuário selecionar a opção CONTRATAR, ele deve escolher a academia que o Personal Trainer irá com ela. Usando o mecanismo de busca e encontrando a melhor opção para ela, assim seguindo para os próximos passos de pagamento:
+### REALIZANDO PAGAMENTO
+![Contratando - Cliente - Finalizando o Pagamento](https://user-images.githubusercontent.com/62557235/170886321-aef4e1be-227b-48e3-921b-1ba8938b9a78.png)
 ***
-### CÁLCULO DE PAGAMENTO
-![Contratando - Cliente - Realizando o pagamento_Easy-Resize com](https://user-images.githubusercontent.com/62557235/161387078-d4a73811-0c2e-4c4a-b2c0-3f4044da1d3b.jpg)
+### ESCOLHENDO FORMA DE PAGAMENTO E INSERINDO OS DADOS DO CARTÃO
+Nesta tela o Cliente irá primeiramente escolher a forma de pagamento, sendo as opções: crédito e débito. Após fazer a escolha, o cliente poderá inserir os dados do cartão. Após inserir, o cliente poderá clicar em 'FINALIZAR' para ir para a tela de aguardando resposta da solicitação.
 ***
-### FINALIZANDO PAGAMENTO
-![Contratando - Cliente - Finalizando o Pagamento_Easy-Resize com](https://user-images.githubusercontent.com/62557235/161387089-b3cf3cbf-8279-45aa-a4b0-4bcab0418360.jpg)
+### AGUARDANDO RESPOSTA DA SOLICITAÇÃO
+![Confirmação de CREF - Personal 5 – 1](https://user-images.githubusercontent.com/62557235/170886472-0a34953e-c8dc-47c0-b1e7-5fa1e9e7a712.png)
 ***
-### GERENCIAMENTO DE PAGAMENTO
-Enquanto realiza o pagamento, o sistema mostra as taxas e o valor que deverão ser pagas, podendo também aplicar algum cupom de desconto promocional entregue pelo 404 TRAINER ou por meio de parcerias por fora do aplicativo. Assim, realizando o pagamento de forma correta, será enviado uma notificação de agendamento para o Personal Trainer, em que ele pode aceitar e iniciar a conexão entre os dois, finalizando a parte de pagamento.
+## AGUARDANDO RESPOSTA DA SOLICITAÇÃO
+Nesta tela o Cliente visualiza que seu pagamento foi concluído com sucesso e sua solicitação está aguardando resposta do Personal Trainer.
 ***
 
 

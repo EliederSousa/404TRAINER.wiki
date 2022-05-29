@@ -13,7 +13,7 @@
 
 ### **ESPECIFICAÇÃO DE CASOS DE USO**
 * [Especificação | UC001 - Recomendação de Personal](https://github.com/EliederSousa/404TRAINER/wiki/Especifica%C3%A7%C3%A3o-UC001-Recomenda%C3%A7%C3%A3o-de-Personal)
-* [Especificação | UC002 - Solicitação de um Personal Trainer](https://github.com/EliederSousa/404TRAINER/wiki/Especifica%C3%A7%C3%A3o-UC002-Solicita%C3%A7%C3%A3o-de-um-Personal-Trainer)
+* [Especificação | UC002 - Solicitação de Personal Trainer](https://github.com/EliederSousa/404TRAINER/wiki/Especifica%C3%A7%C3%A3o-UC002-Solicita%C3%A7%C3%A3o-de-um-Personal-Trainer)
 * [Especificação | UC003 - Cadastro do Personal Trainer](https://github.com/EliederSousa/404TRAINER/wiki/Especifica%C3%A7%C3%A3o-UC003-Cadastro-do-Personal-Trainer)
 * [Especificação | UC004 - Pagamento por Parte do Cliente](https://github.com/EliederSousa/404TRAINER/wiki/ESPECIFICAÇÃO-UC004-PAGAMENTO-POR-PARTE-DO-CLIENTE)
 
@@ -23,5 +23,5 @@
 ### **PROTÓTIPOS DE TELA**
 * [Protótipo de Tela | UC001 - Recomendação de Personal Trainer](https://github.com/EliederSousa/404TRAINER/wiki/PROTÓTIPO-DE-TELA-UC003)
 * [Protótipo de Tela | UC002 - Solicitação de Personal Trainer](https://github.com/EliederSousa/404TRAINER/wiki/PROTÓTIPO-DE-TELA-UC004)
-* [Protótipo de Tela | UC003 - Cadastro de Personal Trainer](https://github.com/EliederSousa/404TRAINER/wiki/PROTÓTIPO-DE-TELA-UC002)
-* [Protótipo de Tela | UC004 - Gerenciamento de Pagamento](https://github.com/EliederSousa/404TRAINER/wiki/PROTÓTIPO-DE-TELA-UC005)
+* [Protótipo de Tela | UC003 - Cadastro do Personal Trainer](https://github.com/EliederSousa/404TRAINER/wiki/PROTÓTIPO-DE-TELA-UC002)
+* [Protótipo de Tela | UC004 - Pagamento por Parte do Cliente](https://github.com/EliederSousa/404TRAINER/wiki/PROTÓTIPO-DE-TELA-UC005)

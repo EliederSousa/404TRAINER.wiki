@@ -1,7 +1,7 @@
 ***
 ![loguinho2](https://user-images.githubusercontent.com/62557235/156682805-769bc45e-1dd8-4d04-9c26-c029267a78ed.png)
 ## DIAGRAMA DE CLASSES DE DOMÍNIO
-![image](https://user-images.githubusercontent.com/73514316/170884741-1447efb6-f4ae-4939-9a75-8c1f02741a68.png)
+![242424](https://user-images.githubusercontent.com/62557235/170886985-303004b6-5ce2-4fe8-8f0b-f6e115e6f0db.png)
 
 
 ## DICIONÁRIO DE DADOS

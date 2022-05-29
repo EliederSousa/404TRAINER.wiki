@@ -10,7 +10,7 @@
 | --- | --- |
 | Atores | Principal: Personal Trainer |
 | Sumário | Permitir o Personal solicitar o cadastro no sistema |
-| Complexidade | Média |
+| Complexidade | Alta|
 | Pré-Condições | Formulário de solicitação de cadastro do personal exibido |
 | Pós-Condições | Informações do personal são armazenadas, estado da aprovação de solicitação <br> registrado e os dados são enviados para a aprovação do gerente|
 | Pontos de Inclusão | Não há |
@@ -34,16 +34,16 @@
 |  | 2. Sistema informa ao personal que já existe esse usuário no sistema e pede para inserir outro usuário <br> 3. Sistema continua no passo 1 |
 ***
 
-## FLUXO ALTERNATIVO - PASSO 4 - DADOS INVÁLIDOS OU NÃO INFORMADOS
+## FLUXO ALTERNATIVO - PASSO 5 - DADOS INVÁLIDOS OU NÃO INFORMADOS
 | Ações do Ator | Ações do Sistema |
 | --- | --- |
-|  | 4. Sistema informa ao personal que existem dados inconsistentes <br> 5. Sistema continua no passo 3 |
+|  | 5. Sistema informa ao personal que existem dados inconsistentes <br> 6. Sistema continua no passo 4 |
 ***
 
-## FLUXO ALTERNATIVO - PASSO 7 - DADOS INVÁLIDOS OU NÃO INFORMADOS DO CREF
+## FLUXO ALTERNATIVO - PASSO 9 - DADOS INVÁLIDOS OU NÃO INFORMADOS DO CREF
 | Ações do Ator | Ações do Sistema |
 | --- | --- |
-|  | 7. Sistema informa ao personal que existem dados inconsistentes <br> 8. Sistema continua no passo 6 |
+|  | 9. Sistema informa ao personal que existem dados inconsistentes <br> 10. Sistema continua no passo 8 |
 ***
 
  

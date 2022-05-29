@@ -7,5 +7,5 @@
 
 > Dessa forma, os usuários possuem uma liberdade maior e mais otimizada para escolha dos profissionais, analisando sua formação e áreas de trabalho, dados que são fornecidos pelo profissional ao se cadastrar à empresa, que passa por uma confirmação do código CREF(registro para poder atuar como educador físico) cadastrado no CONFEF(Conselho Federal de Intervenção do Profissional de Educação Física) após se graduar na área, assim, garantindo integridade do profissional e segurança ao nosso negócio. 
 
-> O cliente, também poderá escolher seu personal trainer, agendar treinos, pagar pela própria aplicação (preço de serviço fornecido pelo profissional + [5% de taxa inclusa do aplicativo](https://github.com/EliederSousa/404TRAINER/wiki/MONETIZAÇÃO-DO-APLICATIVO)) e avaliar os personais. 
+> O cliente, também poderá escolher seu personal trainer, agendar treinos, pagar pela própria aplicação, tendo a opção de cartão de crédito ou débito, (preço de serviço fornecido pelo profissional + [5% de taxa inclusa do aplicativo](https://github.com/EliederSousa/404TRAINER/wiki/MONETIZAÇÃO-DO-APLICATIVO)) e avaliar os personais. 
 ***

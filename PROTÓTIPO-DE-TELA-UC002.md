@@ -3,7 +3,7 @@
 
 ## AUTOR: JOSÉ EDUARDO BERNARDINO JORGE
 
-## VISUALIZAÇÃO DE PERSONAL TRAINER ESCOLHIDO
+## SOLICITAÇÃO DE PERSONAL TRAINER
 ![Contratando - Cliente - Avaliação do Personal – 1 (1)](https://user-images.githubusercontent.com/62557235/170883350-b3cc2596-2382-40b1-8f55-5e0491ba76da.png)
 ***
 ### VISUALIZAÇÃO DE PERSONAL TRAINER ESCOLHIDO

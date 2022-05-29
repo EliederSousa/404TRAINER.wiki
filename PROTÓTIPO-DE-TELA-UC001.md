@@ -4,18 +4,16 @@
 ## AUTOR: MATHEUS HENRIQUE DA SILVA APOSTULO
 
 ## RECOMENDAÇÃO DE PERSONAL TRAINER
-![Pagina Inicial - Recomendação_Easy-Resize com](https://user-images.githubusercontent.com/62557235/161385984-3141446e-eef5-4c28-923c-203c20028121.jpg)
+![Pagina Inicial - Recomendação](https://user-images.githubusercontent.com/62557235/170879235-1be55d56-e511-4022-85b1-96592425f658.png)
 ***
 ### RECOMENDAÇÃO DE PERSONAL TRAINER
-No primeiro protótipo, temos a primeira página que irá aparecer ao abrir o aplicativo, em que o maior perfil que está aparecendo é a recomendação feita automaticamente pelo sistema da _404_ de acordo com as preferências de registro do usuário. Dessa forma conseguimos direcionar a melhor opção, visando localidade e qualidade.
+No primeiro protótipo, temos a primeira página que o cliente visualiza ao clicar na opção final da barra ao lado esquerdo, em que solicita ao sistema a visualização de recomendações de Personal Trainers, podendo interagir com as informações mostradas.
+<br>O cliente pode interagir com os botões que cada um realiza uma função dentro do escopo feito:
+ > BOTÕES
+ * CLICAR NO BOTÃO FAVORITAR PERSONAL - Favorita o Personal Trainer. <br>
+ * CLICAR NO BOTÃO CONTRATAR PERSONAL - Redireciona o Cliente para uma outra tela que não faz parte deste protótipo pois é de outro caso de uso, a SOLICITAÇÃO DE PERSONAL. <br>
+ * CLICAR NO BOTÃO PULAR - Pula o Personal recomendado e recomenda outro.
 ***
-
-## ORGANIZAÇÃO DO MENU DE OPÇÕES
-![Menu de Opções de Personal_Easy-Resize com](https://user-images.githubusercontent.com/62557235/161385962-2b73b2bb-f5b3-4691-8dc4-b2995b306bac.jpg)
-***
-### ORGANIZAÇÃO DO MENU DE OPÇÕES
-No segundo protótipo, temos uma outra parte do menu, que se chama MENU DE OPÇÕES, onde aparece várias opções que se encontram perto da localidade do usuário, a aparição é totalmente controlada por meio do sistema de recomendações, então quanto mais acima a opção de personal trainer estiver, mais recomendado ele é para o usuário, seja em questão de localidade ou qualidade.
-
 
 
 

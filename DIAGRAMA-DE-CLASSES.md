@@ -7,12 +7,13 @@
 ## DICIONÁRIO DE DADOS
 
 ### CLASSE _PESSOA_
-A Classe _Pessoa_ será a nossa SuperClasse que terá atributos que serão herdados pelas classes filhas Cliente, Gerente e Personal Trainer.
+A Classe _Pessoa_ será a nossa Classe Pai que terá atributos que serão herdados pelas classes filhas Cliente, Gerente e Personal Trainer.
 |Atributos| Descrição |
 | --- | --- |
 | Nome | Nome completo da pessoa  |
 | Usuário | Usuário que a pessoa usará no sistema |
 | Senha | Senha usada para a autenticação da pessoa no sistema |
+| Foto | Foto para a identificação da pessoa no sistema |
 | Telefone | Telefone de contato da pessoa |
 ***
 
@@ -46,23 +47,21 @@ A Classe Gerente é classe filha de _Pessoa_, portanto, herda os seus atributos.
 ***
 
 ### CLASSE _SITUAÇÃO_
-A Classe Situação serve para validar o cadastro do Personal Trainer no sistema.
-|Atributos| Descrição |
-| --- | --- |
+A Classe Situação é uma Classe Pai serve para validar o cadastro do Personal Trainer no sistema.
 ***
 
 ### CLASSE SUSPENSO
-A Classe Suspenso é classe filha de _Situação_, portanto, herda os seus atributos. Ela é referente à quando o Personal Trainer
+A Classe Suspenso é classe filha de _Situação_, portanto, herda os seus atributos. Ela é referente a quando o Personal Trainer
 é SUSPENSO no processo de validação do CREF.
 ***
 
 ### CLASSE APROVADO
-A Classe Aprovado é classe filha de _Situação_, portanto, herda os seus atributos. Ela é referente à quando o Personal Trainer
+A Classe Aprovado é classe filha de _Situação_, portanto, herda os seus atributos. Ela é referente a quando o Personal Trainer
 é APROVADO no processo de validação do CREF.
 ***
 
 ### CLASSE REPROVADO
-A Classe Reprovado é classe filha de _Situação_, portanto, herda os seus atributos. Ela é referente à quando o Personal Trainer
+A Classe Reprovado é classe filha de _Situação_, portanto, herda os seus atributos. Ela é referente a quando o Personal Trainer
 é REPROVADO no processo de validação do CREF.
 ***
 
@@ -82,6 +81,6 @@ A Classe Solicitação possui atributos referentes ao que foi negociado pelo Cli
 | Local | Armazena o Local que o Cliente escolheu para o treino |
 ***
 
-### CLASSE MENSAGEM
-A Classe Mensagem serve para fazer a comunicação do Cliente e Personal a cada solicitação feita.
+### CLASSE CHAT
+A Classe Chat serve para fazer a comunicação do Cliente e Personal a cada solicitação feita.
 ***

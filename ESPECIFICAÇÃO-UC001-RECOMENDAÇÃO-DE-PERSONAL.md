@@ -38,5 +38,5 @@
 ### FLUXO ALTERNATIVO - Passo 1 - Usuário pula recomendação
 | Ações do Ator | Ações do Sistema |
 | --- | --- |
-| 2. Cliente pula o Personal Recomendado | 3. Sistema continua no passo 1 |
+| 2. Cliente pula o Personal recomendado | 3. Sistema continua no passo 1 |
 ***

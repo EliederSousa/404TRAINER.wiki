@@ -34,6 +34,12 @@
 |  | 2. Sistema informa ao personal que já existe esse usuário no sistema e pede para inserir outro usuário <br> 3. Sistema continua no passo 1 |
 ***
 
+## FLUXO ALTERNATIVO - PASSO 2 - SENHAS NÃO COINCIDEM
+| Ações do Ator | Ações do Sistema |
+| --- | --- |
+|  | 2. Sistema informa ao personal que as senhas digitas não se coincidem <br> 3. Sistema continua no passo 1 |
+***
+
 ## FLUXO ALTERNATIVO - PASSO 5 - DADOS INVÁLIDOS OU NÃO INFORMADOS
 | Ações do Ator | Ações do Sistema |
 | --- | --- |

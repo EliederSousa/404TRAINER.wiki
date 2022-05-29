@@ -4,28 +4,33 @@
 ## AUTOR: ELIEDER DAMASCENO SOUSA
 
 ## CADASTRO DO PERSONAL TRAINER
-![Opções de Login – Personal_Easy-Resize com](https://user-images.githubusercontent.com/62557235/161386532-5215a6c8-9ff2-4e68-946c-97f0b94eebbf.jpg)
+![Registro - Personal 1](https://user-images.githubusercontent.com/62557235/170884629-367635ed-eb8c-42b7-bd90-d6d085efeac3.png)
+
 ***
-### PRÉ-REGISTRO DE USUÁRIO BÁSICO
-![Registro - Personal 1_Easy-Resize com](https://user-images.githubusercontent.com/62557235/161386550-bfe8e6db-661a-4615-97f0-fa86b7f947fe.jpg)
+### INSERINDO DADOS
+Nesta tela o Personal insere seus dados básicos para registro, sendo eles: usuário, senha e confirmação de senha. Além disso, o cliente pode anexar uma imagem. Assim, ele pode clicar em 'PRÓXIMO' para ir para tela de inserção de dados residenciais.
 ***
-### INFORMAÇÕES RESIDENCIAIS
-![Informações Residenciais - Personal 2_Easy-Resize com](https://user-images.githubusercontent.com/62557235/161386560-287f58ff-394f-4955-8425-d5fdde044262.jpg)
+### INSERÇÃO DE DADOS RESIDENCIAIS
+![Informações Residenciais - Personal 2](https://user-images.githubusercontent.com/62557235/170884771-c521d7ef-7bf3-4d18-ab60-551a346a82a7.png)
+### INSERINDO DADOS
+Nesta tela o Personal insere seus dados residenciais para registro, sendo eles: endereço, país, cidade, estado, CEP e telefone. Assim, ele pode clicar em 'PRÓXIMO' para ir para tela de AVISO DO USO DO CREF.
 ***
 ### AVISO DO USO DO CREF
-![Confirmação de CREF - Personal 3_Easy-Resize com](https://user-images.githubusercontent.com/62557235/161386599-20e5390f-9bed-4ff4-87ee-043a5f35b928.jpg)
+![Confirmação de CREF - Personal 3](https://user-images.githubusercontent.com/62557235/170884897-7c611442-699f-4f3a-a969-ea9de1fd2634.png)
+### AVISO DO USO DO CREF
+Nesta tela o Personal visualiza o aviso que irá ter que informar o CREF na próxima tela. Assim, ele pode clicar em 'ENTENDI' para ir para a tela de INSERÇÃO DO CREF.
 ***
-### CADASTRO DO PERSONAL TRAINER
-Até o momento, o registro ainda é básico, porém nos dois próximos protótipos são a parte mais importante do registro do Personal Trainer, veja:
+### INSERÇÃO DO CREF
+![Confirmação de CREF - Personal 4](https://user-images.githubusercontent.com/62557235/170885065-dd968e1e-76ee-467b-80bf-0d393719de36.png)
 ***
 ### INSERINDO INFORMÇAÕES DO CREF
-![Digitando o CREF - Personal 4_Easy-Resize com](https://user-images.githubusercontent.com/62557235/161386730-bef5e6fa-e581-4adc-a457-188962a752c7.jpg)
+Nesta tela o Personal deve inserir os dados do CREF e aceitar os termos de uso. Assim, ele pode clicar em 'FINALIZAR' e ir para a tela de AGUARDANDO APROVAÇÃO.
+
+### AGUARDANDO APROVAÇÃO
+![Confirmação de CREF - Personal 5](https://user-images.githubusercontent.com/62557235/170885172-b3687067-a402-4185-a9a9-8d50de0b2d24.png)
 ***
-### APÓS ANÁLISE DO CREF
-![Aprovação de CREF - Personal 5_Easy-Resize com](https://user-images.githubusercontent.com/62557235/161386745-6fbc7ced-c496-474d-b678-431294880c4e.jpg)
-***
-### CADASTRO DO PERSONAL TRAINER
-Após o envio do CREF para o sistema da 404, é realizado uma análise do documento enviado. O sistema irá avaliar se o CREF é válido e se o profissional está qualificado para exercer em tal área. Dessa forma, garantimos segurança, profissionalismo e qualidade do aplicativo.
+### AGUARDANDO APROVAÇÃO
+Nesta tela o Personal é avisado que foi realizado com sucesso o envio do seu CREF para a validação.
 ***
 
 

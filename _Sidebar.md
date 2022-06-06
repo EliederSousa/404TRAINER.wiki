@@ -27,5 +27,5 @@
 * [Diagrama de Classes](https://github.com/EliederSousa/404TRAINER/wiki/DIAGRAMA-DE-CLASSES)
 
 ### **DIGRAMAS DE SEQUÊNCIA**
-* [Diagrama de Sequência | UC004 - Pagamento por Parte do Cliente](https://github.com/EliederSousa/404TRAINER/wiki/DIAGRAMA-DE-CLASSES)
+* [Diagrama de Sequência | UC004 - Pagamento por Parte do Cliente](https://github.com/EliederSousa/404TRAINER/wiki/DIAGRAMA-DE-SEQUENCIA-UC004-PAGAMENTO-POR-PARTE-DO-CLIENTE)
 

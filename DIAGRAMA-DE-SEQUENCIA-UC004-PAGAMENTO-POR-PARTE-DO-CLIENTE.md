@@ -6,3 +6,5 @@
 ## DIAGRAMA DE SEQUÊNCIA UC004 PAGAMENTO POR PARTE DO CLIENTE
 ![unknown](https://user-images.githubusercontent.com/62557235/172260715-d704da07-e552-45f0-8fb3-0ca26724ee6d.png)
 
+[CLIQUE AQUI PARA VER A IMAGEM EM HD](https://ibb.co/fxLDdwp)
+

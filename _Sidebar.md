@@ -17,11 +17,15 @@
 * [Especificação | UC003 - Cadastro do Personal Trainer](https://github.com/EliederSousa/404TRAINER/wiki/Especifica%C3%A7%C3%A3o-UC003-Cadastro-do-Personal-Trainer)
 * [Especificação | UC004 - Pagamento por Parte do Cliente](https://github.com/EliederSousa/404TRAINER/wiki/ESPECIFICAÇÃO-UC004-PAGAMENTO-POR-PARTE-DO-CLIENTE)
 
-### **DIAGRAMA DE CLASSES DE DOMÍNIO**
-* [Diagrama de Classes](https://github.com/EliederSousa/404TRAINER/wiki/DIAGRAMA-DE-CLASSES)
-
 ### **PROTÓTIPOS DE TELA**
 * [Protótipo de Tela | UC001 - Recomendação de Personal Trainer](https://github.com/EliederSousa/404TRAINER/wiki/PROTÓTIPO-DE-TELA-UC001)
 * [Protótipo de Tela | UC002 - Solicitação de Personal Trainer](https://github.com/EliederSousa/404TRAINER/wiki/PROTÓTIPO-DE-TELA-UC002)
 * [Protótipo de Tela | UC003 - Cadastro do Personal Trainer](https://github.com/EliederSousa/404TRAINER/wiki/PROTÓTIPO-DE-TELA-UC003)
 * [Protótipo de Tela | UC004 - Pagamento por Parte do Cliente](https://github.com/EliederSousa/404TRAINER/wiki/PROTÓTIPO-DE-TELA-UC004)
+
+### **DIAGRAMA DE CLASSES DE DOMÍNIO**
+* [Diagrama de Classes](https://github.com/EliederSousa/404TRAINER/wiki/DIAGRAMA-DE-CLASSES)
+
+### **DIGRAMAS DE SEQUÊNCIA**
+* [Diagrama de Sequência | UC004 - Pagamento por Parte do Cliente](https://github.com/EliederSousa/404TRAINER/wiki/DIAGRAMA-DE-CLASSES)
+

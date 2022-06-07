@@ -28,6 +28,7 @@
 
 ### **DIAGRAMAS DE SEQUÊNCIA**
 * [Diagrama de Sequência | UC001 - Visualizar Recomendação de Personal](https://github.com/EliederSousa/404TRAINER/wiki/Diagrama-de-Sequência-%7C-UC001---Recomendação-de-Personal-Trainer)
+* [Diagrama de Sequência | UC002 - Solicitação de Personal Trainer](https://github.com/EliederSousa/404TRAINER/wiki/Diagrama-de-Sequência-%7C-UC002---Solicitação-de-Personal-Trainer)
 * [Diagrama de Sequência | UC003 - Cadastro do Personal Trainer](https://github.com/EliederSousa/404TRAINER/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC003---Cadastro-do-Personal-Trainer)
 * [Diagrama de Sequência | UC004 - Pagamento por Parte do Cliente](https://github.com/EliederSousa/404TRAINER/wiki/DIAGRAMA-DE-SEQUENCIA-UC004-PAGAMENTO-POR-PARTE-DO-CLIENTE)
 

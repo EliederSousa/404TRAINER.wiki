@@ -33,7 +33,7 @@
 * [Diagrama de Sequência | UC004 - Pagamento por Parte do Cliente](https://github.com/EliederSousa/404TRAINER/wiki/DIAGRAMA-DE-SEQUENCIA-UC004-PAGAMENTO-POR-PARTE-DO-CLIENTE)
 
 ### **LEVANTAMENTO DE REQUISITOS**
-* [Levantamento DE Requisitos]()
+* [Levantamento de Requisitos]()
 
 
 

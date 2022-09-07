@@ -15,7 +15,7 @@
 
 
 ### VALIDAÇÃO DO PERSONAL TRAINER
-|   [RF001]   | VALIDAÇÃO DO PERSONAL TRAINER |
+|   [RNF001]   | VALIDAÇÃO DO PERSONAL TRAINER |
 | --- | --- |
 | NÚMERO DO REQUISITO| 1 |
 | DESCRIÇÃO | O sistema irá pegar o CREF inserido pelo personal e constar no sistema da CONFEF se o documento é valido ou não, assim retornará se o personal está liberado para usar o aplicativo. |
@@ -37,7 +37,7 @@
 | RISCO (PARA O PROJETO) | Baixo. |
 ***
 ### RECOMENDAÇÃO DE PERSONAL
-|   [RF003]   | RECOMENDAÇÃO DE PERSONAL |
+|   [RNF003]   | RECOMENDAÇÃO DE PERSONAL |
 | --- | --- |
 | NÚMERO DO REQUISITO| 3 |
 | DESCRIÇÃO | O sistema deve selecionar os melhores Personal Trainers que aproxima-se da localização atual do usuário. |

@@ -34,6 +34,7 @@
 
 ### **LEVANTAMENTO DE REQUISITOS**
 * [Levantamento de Requisitos](https://github.com/EliederSousa/404TRAINER/wiki/LEVANTAMENTO-DE-REQUISITOS)
+* [Esforço, Relevância e Risco](https://github.com/EliederSousa/404TRAINER/wiki/ESFORÇO-RELEVÂNCIA-E-RISCO)
 
 
 
